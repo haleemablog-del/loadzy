@@ -507732,5 +507732,2160 @@
     ],
     "famousFor": [],
     "goods": []
+  },
+  {
+    "name": "Sanguem",
+    "slug": "sanguem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Sanguem Market",
+    "slug": "sanguem-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Sanvordem–Curchorem trade belt",
+    "slug": "sanvordemcurchorem-trade-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Kushavati",
+    "slug": "kushavati-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Dharbandora",
+    "slug": "dharbandora-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Dharbandora town centre",
+    "slug": "dharbandora-town-centre-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Usgao–Dharbandora corridor",
+    "slug": "usgaodharbandora-corridor-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Quepem",
+    "slug": "quepem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Curchorem",
+    "slug": "curchorem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Curchorem Market",
+    "slug": "curchorem-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Curchorem railway area",
+    "slug": "curchorem-railway-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mollem / Goa–Karnataka corridor",
+    "slug": "mollem-goakarnataka-corridor-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Tiswadi",
+    "slug": "tiswadi-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Panaji",
+    "slug": "panaji-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Patto / EDC Complex",
+    "slug": "patto-edc-complex-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Panjim Market",
+    "slug": "panjim-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Kadamba Bus Stand area",
+    "slug": "kadamba-bus-stand-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Santa Inez",
+    "slug": "santa-inez-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Bardez",
+    "slug": "bardez-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mapusa",
+    "slug": "mapusa-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mapusa Municipal Market",
+    "slug": "mapusa-municipal-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mapusa Industrial Estate",
+    "slug": "mapusa-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Thivim Industrial Estate",
+    "slug": "thivim-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Karaswada",
+    "slug": "karaswada-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Calangute–Candolim belt",
+    "slug": "calangutecandolim-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Pernem",
+    "slug": "pernem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Pernem Market",
+    "slug": "pernem-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mopa Airport influence area",
+    "slug": "mopa-airport-influence-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Tuem Industrial Estate",
+    "slug": "tuem-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Morjim–Ashwem belt",
+    "slug": "morjimashwem-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Bicholim",
+    "slug": "bicholim-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Bicholim Industrial Estate",
+    "slug": "bicholim-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Bicholim Market",
+    "slug": "bicholim-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mayem",
+    "slug": "mayem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Sattari",
+    "slug": "sattari-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Valpoi",
+    "slug": "valpoi-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Valpoi Market",
+    "slug": "valpoi-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Honda Industrial Estate",
+    "slug": "honda-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Poriem",
+    "slug": "poriem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Salcete",
+    "slug": "salcete-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Margao",
+    "slug": "margao-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Margao Municipal Market",
+    "slug": "margao-municipal-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Madgaon Railway Station area",
+    "slug": "madgaon-railway-station-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Margao Industrial Estate",
+    "slug": "margao-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Aquem",
+    "slug": "aquem-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Colva Road commercial belt",
+    "slug": "colva-road-commercial-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mormugao",
+    "slug": "mormugao-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Vasco da Gama",
+    "slug": "vasco-da-gama-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Mormugao Port area",
+    "slug": "mormugao-port-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Sancoale Industrial Estate",
+    "slug": "sancoale-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Verna Industrial Estate",
+    "slug": "verna-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Dabolim Airport area",
+    "slug": "dabolim-airport-area-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Vasco Market",
+    "slug": "vasco-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Chicalim / Zuarinagar belt",
+    "slug": "chicalim-zuarinagar-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Ponda",
+    "slug": "ponda-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Kundaim Industrial Estate",
+    "slug": "kundaim-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Bethora Industrial Estate",
+    "slug": "bethora-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Marcaim Industrial Estate",
+    "slug": "marcaim-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Ponda Market",
+    "slug": "ponda-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Farmagudi",
+    "slug": "farmagudi-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Kakoda Industrial Estate",
+    "slug": "kakoda-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Quepem Market",
+    "slug": "quepem-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Cuncolim Industrial Estate",
+    "slug": "cuncolim-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Cuncolim Market",
+    "slug": "cuncolim-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Canacona",
+    "slug": "canacona-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Chaudi / Canacona",
+    "slug": "chaudi-canacona-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Canacona Market",
+    "slug": "canacona-market-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Palolem–Agonda belt",
+    "slug": "palolemagonda-belt-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Canacona Industrial Estate",
+    "slug": "canacona-industrial-estate-transport",
+    "state": "Goa"
+  },
+  {
+    "name": "Ajmer",
+    "slug": "ajmer-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kishangarh",
+    "slug": "kishangarh-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kishangarh Marble Industrial Area",
+    "slug": "kishangarh-marble-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Parbatpura Industrial Area",
+    "slug": "parbatpura-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Makhupura Industrial Area",
+    "slug": "makhupura-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Beawar",
+    "slug": "beawar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Beawar Industrial Area",
+    "slug": "beawar-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Alwar",
+    "slug": "alwar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Balotra",
+    "slug": "balotra-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Balotra Textile Industrial Area",
+    "slug": "balotra-textile-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jasol",
+    "slug": "jasol-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jasol Textile / Handicraft Cluster",
+    "slug": "jasol-textile-handicraft-cluster-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pachpadra",
+    "slug": "pachpadra-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Banswara",
+    "slug": "banswara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Banswara Industrial Area",
+    "slug": "banswara-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kushalgarh",
+    "slug": "kushalgarh-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Baran",
+    "slug": "baran-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Baran Industrial Area",
+    "slug": "baran-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Anta",
+    "slug": "anta-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Barmer",
+    "slug": "barmer-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Barmer Industrial Area",
+    "slug": "barmer-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bharatpur",
+    "slug": "bharatpur-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Brij Industrial Area",
+    "slug": "brij-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhilwara",
+    "slug": "bhilwara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhilwara Industrial Area",
+    "slug": "bhilwara-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Textile Park, Rupaheli",
+    "slug": "textile-park-rupaheli-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Gulabpura",
+    "slug": "gulabpura-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bikaner",
+    "slug": "bikaner-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bichhwal Industrial Area",
+    "slug": "bichhwal-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Karni Industrial Area",
+    "slug": "karni-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Ceramic Park, Gajner",
+    "slug": "ceramic-park-gajner-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Napasar",
+    "slug": "napasar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bundi",
+    "slug": "bundi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Keshoraipatan",
+    "slug": "keshoraipatan-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Chittorgarh",
+    "slug": "chittorgarh-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Chanderiya Industrial Area",
+    "slug": "chanderiya-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nimbahera",
+    "slug": "nimbahera-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nimbahera Cement Industrial Belt",
+    "slug": "nimbahera-cement-industrial-belt-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Churu",
+    "slug": "churu-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sujangarh",
+    "slug": "sujangarh-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Dausa",
+    "slug": "dausa-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Dausa Industrial Area",
+    "slug": "dausa-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bandikui",
+    "slug": "bandikui-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Didwana",
+    "slug": "didwana-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Didwana Industrial Area",
+    "slug": "didwana-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Deeg",
+    "slug": "deeg-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Dholpur",
+    "slug": "dholpur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Dholpur Industrial Area",
+    "slug": "dholpur-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bari",
+    "slug": "bari-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Dungarpur",
+    "slug": "dungarpur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sagwara",
+    "slug": "sagwara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Hanumangarh",
+    "slug": "hanumangarh-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nohar",
+    "slug": "nohar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jaipur",
+    "slug": "jaipur-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sitapura Industrial Area / EPIP",
+    "slug": "sitapura-industrial-area-epip-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Vishwakarma Industrial Area (VKI)",
+    "slug": "vishwakarma-industrial-area-vki-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Malviya Industrial Area",
+    "slug": "malviya-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Mansarovar Industrial Area",
+    "slug": "mansarovar-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bagru",
+    "slug": "bagru-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Johari Bazaar",
+    "slug": "johari-bazaar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bapu Bazaar",
+    "slug": "bapu-bazaar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kishanpole Bazaar",
+    "slug": "kishanpole-bazaar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Transport Nagar",
+    "slug": "transport-nagar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Chomu",
+    "slug": "chomu-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jalore",
+    "slug": "jalore-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jalore Industrial Area",
+    "slug": "jalore-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhinmal",
+    "slug": "bhinmal-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jaisalmer",
+    "slug": "jaisalmer-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pokaran",
+    "slug": "pokaran-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jhalawar",
+    "slug": "jhalawar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Mama Bhanja Industrial Area",
+    "slug": "mama-bhanja-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhawani Mandi",
+    "slug": "bhawani-mandi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jhunjhunu",
+    "slug": "jhunjhunu-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jhunjhunu Industrial Area",
+    "slug": "jhunjhunu-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Chirawa",
+    "slug": "chirawa-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Jodhpur",
+    "slug": "jodhpur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Boranada Industrial Area",
+    "slug": "boranada-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Basni Industrial Area",
+    "slug": "basni-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Mandore Industrial Area",
+    "slug": "mandore-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sangariya Industrial Area",
+    "slug": "sangariya-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Osian",
+    "slug": "osian-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Karauli",
+    "slug": "karauli-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Karauli Industrial Area",
+    "slug": "karauli-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Hindaun City",
+    "slug": "hindaun-city-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Khairthal",
+    "slug": "khairthal-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhiwadi",
+    "slug": "bhiwadi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhiwadi Industrial Area",
+    "slug": "bhiwadi-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Khushkhera Industrial Area",
+    "slug": "khushkhera-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Tapukara",
+    "slug": "tapukara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Tapukara Industrial Area",
+    "slug": "tapukara-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Tijara",
+    "slug": "tijara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kota",
+    "slug": "kota-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Indraprastha Industrial Area",
+    "slug": "indraprastha-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Ranpur Industrial Area",
+    "slug": "ranpur-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Stone Park, Gundi Fatehpur",
+    "slug": "stone-park-gundi-fatehpur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Ramganj Mandi",
+    "slug": "ramganj-mandi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kotputli",
+    "slug": "kotputli-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kotputli Industrial Area",
+    "slug": "kotputli-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Neemrana",
+    "slug": "neemrana-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Neemrana Industrial Area",
+    "slug": "neemrana-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Ghiloth Industrial Area",
+    "slug": "ghiloth-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Shahjahanpur Industrial Area",
+    "slug": "shahjahanpur-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Behror",
+    "slug": "behror-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nagaur",
+    "slug": "nagaur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Makrana Marble Cluster",
+    "slug": "makrana-marble-cluster-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nagaur Industrial Area",
+    "slug": "nagaur-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Merta City",
+    "slug": "merta-city-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pali",
+    "slug": "pali-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pali Industrial Area",
+    "slug": "pali-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sojat",
+    "slug": "sojat-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Phalodi",
+    "slug": "phalodi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Phalodi Industrial Area",
+    "slug": "phalodi-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pratapgarh",
+    "slug": "pratapgarh-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pratapgarh Industrial Area",
+    "slug": "pratapgarh-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Chhoti Sadri",
+    "slug": "chhoti-sadri-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Rajsamand",
+    "slug": "rajsamand-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Rajsamand Marble Industrial Belt",
+    "slug": "rajsamand-marble-industrial-belt-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Nathdwara",
+    "slug": "nathdwara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Salumbar",
+    "slug": "salumbar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sawai Madhopur",
+    "slug": "sawai-madhopur-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Kherda Industrial Area",
+    "slug": "kherda-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Gangapur City",
+    "slug": "gangapur-city-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sikar",
+    "slug": "sikar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sikar Industrial Area",
+    "slug": "sikar-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Fatehpur",
+    "slug": "fatehpur-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sirohi",
+    "slug": "sirohi-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Abu Road",
+    "slug": "abu-road-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Abu Road Industrial Area",
+    "slug": "abu-road-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Pindwara",
+    "slug": "pindwara-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sri Ganganagar",
+    "slug": "sri-ganganagar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Udyog Vihar Industrial Area",
+    "slug": "udyog-vihar-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Anupgarh",
+    "slug": "anupgarh-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Tonk",
+    "slug": "tonk-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Tonk Industrial Area",
+    "slug": "tonk-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Deoli",
+    "slug": "deoli-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Udaipur",
+    "slug": "udaipur-2-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Madri Industrial Area",
+    "slug": "madri-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Mewar Industrial Area",
+    "slug": "mewar-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Bhamashah / Kaladwas Industrial Area",
+    "slug": "bhamashah-kaladwas-industrial-area-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Sukher Marble Market",
+    "slug": "sukher-marble-market-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Fatehnagar",
+    "slug": "fatehnagar-transport",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "Delhi",
+    "slug": "delhi-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Jangpura",
+    "slug": "jangpura-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kalkaji",
+    "slug": "kalkaji-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Badarpur",
+    "slug": "badarpur-2-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Sadar Bazar",
+    "slug": "sadar-bazar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Chandni Chowk",
+    "slug": "chandni-chowk-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Burari",
+    "slug": "burari-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Adarsh Nagar",
+    "slug": "adarsh-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Badli",
+    "slug": "badli-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Delhi Cantt",
+    "slug": "delhi-cantt-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "New Delhi",
+    "slug": "new-delhi-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Patel Nagar",
+    "slug": "patel-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Karol Bagh",
+    "slug": "karol-bagh-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Shakur Basti",
+    "slug": "shakur-basti-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Shalimar Bagh",
+    "slug": "shalimar-bagh-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Model Town",
+    "slug": "model-town-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Najafgarh",
+    "slug": "najafgarh-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Matiala",
+    "slug": "matiala-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Dwarka",
+    "slug": "dwarka-2-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Bijwasan",
+    "slug": "bijwasan-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mundka",
+    "slug": "mundka-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Narela",
+    "slug": "narela-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Bawana",
+    "slug": "bawana-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kirari",
+    "slug": "kirari-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Nangloi Jat",
+    "slug": "nangloi-jat-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Rohini",
+    "slug": "rohini-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Karawal Nagar",
+    "slug": "karawal-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Gokalpur",
+    "slug": "gokalpur-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Yamuna Vihar",
+    "slug": "yamuna-vihar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Shahdara",
+    "slug": "shahdara-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Gandhi Nagar",
+    "slug": "gandhi-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Vishwas Nagar",
+    "slug": "vishwas-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Patparganj",
+    "slug": "patparganj-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Chhatarpur",
+    "slug": "chhatarpur-2-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Malviya Nagar",
+    "slug": "malviya-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Deoli",
+    "slug": "deoli-3-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mehrauli",
+    "slug": "mehrauli-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Vikaspuri",
+    "slug": "vikaspuri-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Janakpuri",
+    "slug": "janakpuri-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Rajouri Garden",
+    "slug": "rajouri-garden-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Khari Baoli",
+    "slug": "khari-baoli-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Bhagirath Palace",
+    "slug": "bhagirath-palace-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kashmere Gate",
+    "slug": "kashmere-gate-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Karol Bagh Market",
+    "slug": "karol-bagh-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Connaught Place",
+    "slug": "connaught-place-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Paharganj",
+    "slug": "paharganj-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Azadpur Mandi",
+    "slug": "azadpur-mandi-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Wazirpur Industrial Area",
+    "slug": "wazirpur-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Lawrence Road Industrial Area",
+    "slug": "lawrence-road-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Narela Industrial Area",
+    "slug": "narela-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Bawana Industrial Area",
+    "slug": "bawana-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mundka Industrial Area",
+    "slug": "mundka-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Nangloi",
+    "slug": "nangloi-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Gandhi Nagar Market",
+    "slug": "gandhi-nagar-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Seelampur",
+    "slug": "seelampur-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Ghazipur Fruit & Vegetable Market",
+    "slug": "ghazipur-fruit-vegetable-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Patparganj Industrial Area",
+    "slug": "patparganj-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mayur Vihar",
+    "slug": "mayur-vihar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Laxmi Nagar",
+    "slug": "laxmi-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Okhla Industrial Area Phase I",
+    "slug": "okhla-industrial-area-phase-i-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Okhla Industrial Area Phase II",
+    "slug": "okhla-industrial-area-phase-ii-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Okhla Industrial Area Phase III",
+    "slug": "okhla-industrial-area-phase-iii-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Nehru Place",
+    "slug": "nehru-place-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kalkaji Market",
+    "slug": "kalkaji-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Jasola District Centre",
+    "slug": "jasola-district-centre-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Saket District Centre",
+    "slug": "saket-district-centre-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Hauz Khas",
+    "slug": "hauz-khas-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Green Park",
+    "slug": "green-park-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Dwarka Sub-City",
+    "slug": "dwarka-sub-city-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kapashera",
+    "slug": "kapashera-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mundhela Kalan",
+    "slug": "mundhela-kalan-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Kirti Nagar Furniture Market",
+    "slug": "kirti-nagar-furniture-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Moti Nagar Industrial Area",
+    "slug": "moti-nagar-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Naraina Industrial Area Phase I",
+    "slug": "naraina-industrial-area-phase-i-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Naraina Industrial Area Phase II",
+    "slug": "naraina-industrial-area-phase-ii-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Mayapuri Industrial Area",
+    "slug": "mayapuri-industrial-area-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Tilak Nagar",
+    "slug": "tilak-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Janakpuri District Centre",
+    "slug": "janakpuri-district-centre-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Uttam Nagar",
+    "slug": "uttam-nagar-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Rajouri Garden Market",
+    "slug": "rajouri-garden-market-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Inter-district / citywide",
+    "slug": "inter-district-citywide-transport",
+    "state": "Delhi"
+  },
+  {
+    "name": "Almora",
+    "slug": "almora-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Ranikhet",
+    "slug": "ranikhet-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dwarahat",
+    "slug": "dwarahat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bhikiyasain",
+    "slug": "bhikiyasain-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Chaukhutia",
+    "slug": "chaukhutia-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Sult",
+    "slug": "sult-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Syalde",
+    "slug": "syalde-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jainti",
+    "slug": "jainti-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Lamgara",
+    "slug": "lamgara-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhaulchina",
+    "slug": "dhaulchina-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Someshwar",
+    "slug": "someshwar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bhanoli",
+    "slug": "bhanoli-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jalali",
+    "slug": "jalali-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhyari",
+    "slug": "dhyari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bagwalipokhar",
+    "slug": "bagwalipokhar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bageshwar",
+    "slug": "bageshwar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Garur",
+    "slug": "garur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kanda",
+    "slug": "kanda-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kapkot",
+    "slug": "kapkot-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dug-Nakuri",
+    "slug": "dug-nakuri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Shama",
+    "slug": "shama-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bageshwar Town",
+    "slug": "bageshwar-town-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Chamoli",
+    "slug": "chamoli-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Joshimath",
+    "slug": "joshimath-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Karnaprayag",
+    "slug": "karnaprayag-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Gairsain",
+    "slug": "gairsain-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Tharali",
+    "slug": "tharali-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pokhari",
+    "slug": "pokhari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Ghat",
+    "slug": "ghat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jilasu",
+    "slug": "jilasu-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Adibadri",
+    "slug": "adibadri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Nandanagar",
+    "slug": "nandanagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Badrinath",
+    "slug": "badrinath-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Gopeshwar",
+    "slug": "gopeshwar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Champawat",
+    "slug": "champawat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Lohaghat",
+    "slug": "lohaghat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pati",
+    "slug": "pati-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Purnagiri",
+    "slug": "purnagiri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Barakot",
+    "slug": "barakot-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Manch",
+    "slug": "manch-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pulla Gumdesh",
+    "slug": "pulla-gumdesh-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Champawat Town",
+    "slug": "champawat-town-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dehradun",
+    "slug": "dehradun-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rishikesh",
+    "slug": "rishikesh-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Vikasnagar",
+    "slug": "vikasnagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Doiwala",
+    "slug": "doiwala-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Chakrata",
+    "slug": "chakrata-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kalsi",
+    "slug": "kalsi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Tyuni",
+    "slug": "tyuni-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Mussoorie",
+    "slug": "mussoorie-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Selaqui",
+    "slug": "selaqui-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Patel Nagar",
+    "slug": "patel-nagar-2-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dehradun City",
+    "slug": "dehradun-city-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Selaqui Industrial Area",
+    "slug": "selaqui-industrial-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Patel Nagar Industrial Area",
+    "slug": "patel-nagar-industrial-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Haridwar",
+    "slug": "haridwar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Roorkee",
+    "slug": "roorkee-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Laksar",
+    "slug": "laksar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bhagwanpur",
+    "slug": "bhagwanpur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Narsan",
+    "slug": "narsan-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Laldhang",
+    "slug": "laldhang-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "SIDCUL Integrated Industrial Estate",
+    "slug": "sidcul-integrated-industrial-estate-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Roorkee Industrial Area",
+    "slug": "roorkee-industrial-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Haridwar Main Market",
+    "slug": "haridwar-main-market-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bhagwanpur Industrial Area",
+    "slug": "bhagwanpur-industrial-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Nainital",
+    "slug": "nainital-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Haldwani",
+    "slug": "haldwani-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Ramnagar",
+    "slug": "ramnagar-2-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kaladhungi",
+    "slug": "kaladhungi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhari",
+    "slug": "dhari-2-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Betalghat",
+    "slug": "betalghat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Lalkuan",
+    "slug": "lalkuan-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kosya Kutauli",
+    "slug": "kosya-kutauli-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Haldwani Mandi",
+    "slug": "haldwani-mandi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Lalkuan Industrial / Logistics Area",
+    "slug": "lalkuan-industrial-logistics-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Nainital Mall Road",
+    "slug": "nainital-mall-road-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pauri Garhwal",
+    "slug": "pauri-garhwal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pauri",
+    "slug": "pauri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kotdwar",
+    "slug": "kotdwar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Srinagar",
+    "slug": "srinagar-2-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Lansdowne",
+    "slug": "lansdowne-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Thalisain",
+    "slug": "thalisain-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhumakot",
+    "slug": "dhumakot-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Chakisain",
+    "slug": "chakisain-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jakhanikhal",
+    "slug": "jakhanikhal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Birokhal",
+    "slug": "birokhal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rikhnikhal",
+    "slug": "rikhnikhal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Satpuli",
+    "slug": "satpuli-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pauri Town",
+    "slug": "pauri-town-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Srinagar Garhwal",
+    "slug": "srinagar-garhwal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pithoragarh",
+    "slug": "pithoragarh-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dharchula",
+    "slug": "dharchula-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Didihat",
+    "slug": "didihat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Gangolihat",
+    "slug": "gangolihat-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Berinag",
+    "slug": "berinag-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Munsiyari",
+    "slug": "munsiyari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kanalichhina",
+    "slug": "kanalichhina-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Thal",
+    "slug": "thal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pithoragarh Town",
+    "slug": "pithoragarh-town-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rudraprayag",
+    "slug": "rudraprayag-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Ukhimath",
+    "slug": "ukhimath-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jakholi",
+    "slug": "jakholi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Guptkashi",
+    "slug": "guptkashi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rudraprayag Town",
+    "slug": "rudraprayag-town-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Tehri Garhwal",
+    "slug": "tehri-garhwal-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Tehri",
+    "slug": "tehri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Narendranagar",
+    "slug": "narendranagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Devprayag",
+    "slug": "devprayag-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pratapnagar",
+    "slug": "pratapnagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Ghansali",
+    "slug": "ghansali-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhanaulti",
+    "slug": "dhanaulti-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jakhnidhar",
+    "slug": "jakhnidhar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kirtinagar",
+    "slug": "kirtinagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Gaja",
+    "slug": "gaja-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Balganga",
+    "slug": "balganga-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "New Tehri",
+    "slug": "new-tehri-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Udham Singh Nagar",
+    "slug": "udham-singh-nagar-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rudrapur",
+    "slug": "rudrapur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kashipur",
+    "slug": "kashipur-2-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Khatima",
+    "slug": "khatima-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Sitarganj",
+    "slug": "sitarganj-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bazpur",
+    "slug": "bazpur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Jaspur",
+    "slug": "jaspur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Gadarpur",
+    "slug": "gadarpur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Nanakmatta",
+    "slug": "nanakmatta-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Pantnagar Industrial Estate",
+    "slug": "pantnagar-industrial-estate-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Rudrapur SIDCUL",
+    "slug": "rudrapur-sidcul-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Kashipur Industrial Area",
+    "slug": "kashipur-industrial-area-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Uttarkashi",
+    "slug": "uttarkashi-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Bhatwari",
+    "slug": "bhatwari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dunda",
+    "slug": "dunda-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Chinyalisaur",
+    "slug": "chinyalisaur-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Purola",
+    "slug": "purola-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Mori",
+    "slug": "mori-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Barkot",
+    "slug": "barkot-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Joshiyara",
+    "slug": "joshiyara-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Dhauntari",
+    "slug": "dhauntari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Sankari",
+    "slug": "sankari-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Barnigad",
+    "slug": "barnigad-transport",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "Uttarkashi Town",
+    "slug": "uttarkashi-town-transport",
+    "state": "Uttarakhand"
   }
 ]
