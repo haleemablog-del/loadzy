@@ -1,0 +1,854 @@
+[
+  {
+    "folder": "acharapakkam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "adyar-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "aerospace-sez-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "ambattur-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "aminjikarai-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "anakaputhur-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "andhra-pradesh-truck-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "andimadam-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "anna-nagar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "annur-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "ariyalur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "athani-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "aurad-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "badami-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "bagalkote-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bailhongal-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "ballari-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bangalore-transport",
+    "linkedFrom": 29
+  },
+  {
+    "folder": "basavakalyan-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "belagavi-transport",
+    "linkedFrom": 462
+  },
+  {
+    "folder": "bengaluru-aerospace-park-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "bengaluru-anekal-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-central-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-east-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-industrial-hubs-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-it-park-transport",
+    "linkedFrom": 6
+  },
+  {
+    "folder": "bengaluru-north-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-south-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "bengaluru-transport",
+    "linkedFrom": 1547
+  },
+  {
+    "folder": "bengaluru-urban-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "bengaluru-west-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "besant-nagar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "bhalki-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "bidar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "bilgi-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "bommasandra-1st-stage-transport",
+    "linkedFrom": 10
+  },
+  {
+    "folder": "bommasandra-2nd-stage-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "bommasandra-3rd-stage-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "bommasandra-4th-stage-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "bommasandra-jigani-link-road-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "chengalpattu-transport",
+    "linkedFrom": 10
+  },
+  {
+    "folder": "chennai-transport",
+    "linkedFrom": 1584
+  },
+  {
+    "folder": "cheyyur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "chikkabidarakallu-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "chikkodi-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "chitguppa-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "chromepet-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "coimbatore-transport",
+    "linkedFrom": 1567
+  },
+  {
+    "folder": "commercial-transport",
+    "linkedFrom": 2135
+  },
+  {
+    "folder": "doddakannelli-technology-business-hub-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "doddanekkundi-industrial-area-transport",
+    "linkedFrom": 10
+  },
+  {
+    "folder": "doddanekkundi-phase-1-industrial-area-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "doddanekkundi-phase-2-industrial-area-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "dommasandra-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "dyavasandra-1st-phase-industrial-area-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "dyavasandra-2nd-phase-industrial-area-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "dyavasandra-industrial-area-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "east-tambaram-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "egmore-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "electronic-city-industrial-area-transport",
+    "linkedFrom": 17
+  },
+  {
+    "folder": "electronic-city-phase-3-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "electronic-city-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "ennore-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "epip-1st-phase-industrial-area-transport",
+    "linkedFrom": 8
+  },
+  {
+    "folder": "epip-2nd-phase-industrial-area-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "export-oriented-industrial-zone-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "george-town-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "gokak-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "guduvanchery-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "guindy-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "guledgudda-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "hallikheda-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "hardware-park-transport",
+    "linkedFrom": 6
+  },
+  {
+    "folder": "hoovina-hadagali-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "hoskote-industrial-area-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "hukkeri-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "hulsur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "humnabad-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "hunasamaranahalli-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "hungund-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "ilkal-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "industrial-transport",
+    "linkedFrom": 2135
+  },
+  {
+    "folder": "irugur-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "irungattukottai-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "iti-industrial-estate-mahadevapura-transport",
+    "linkedFrom": 6
+  },
+  {
+    "folder": "iyyappanthangal-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "jamkhandi-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "jayankondam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "jigani-1st-phase-transport",
+    "linkedFrom": 11
+  },
+  {
+    "folder": "jigani-2nd-phase-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "jolarpettai-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "kachanayakanahalli-sub-layout-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "kadigenahalli-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kadugodi-industrial-area-transport",
+    "linkedFrom": 16
+  },
+  {
+    "folder": "kagwad-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kamakshipalya-industrial-area-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "kamalnagar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kampli-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kanchipuram-transport",
+    "linkedFrom": 12
+  },
+  {
+    "folder": "karamadai-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "karnataka-truck-transport",
+    "linkedFrom": 6
+  },
+  {
+    "folder": "karumathampatti-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "karunguzhi-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kathivakkam-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "kattigenahalli-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "keezhapalur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kelambakkam-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "kerala-truck-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "kerur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "khanapur-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "kilpauk-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kittur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kodambakkam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kodungaiyur-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "kogilu-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "koyambedu-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "kumbalgodu-1st-phase-industrial-area-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "kumbalgodu-2nd-phase-industrial-area-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "kumbalgodu-3rd-phase-industrial-area-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "kumbalgodu-industrial-area-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "kurugodu-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "madanayakanahalli-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "madhavaram-transport",
+    "linkedFrom": 13
+  },
+  {
+    "folder": "madukkarai-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "madurantakam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "mahalingpur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "manali-transport",
+    "linkedFrom": 12
+  },
+  {
+    "folder": "manyata-tech-park-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "maragondahalli-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "maraimalai-nagar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "maruthi-industrial-estate-whitefield-transport",
+    "linkedFrom": 6
+  },
+  {
+    "folder": "medavakkam-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "mettupalayam-transport",
+    "linkedFrom": 113
+  },
+  {
+    "folder": "mogappair-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "mount-road-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "mudalagi-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "mudhol-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "mudichur-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "muttugadahalli-industrial-estate-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "mylapore-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "nagawara-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "ngef-industrial-estate-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "nippani-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "nolambur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "nungambakkam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "padalam-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "pallavaram-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "pallikaranai-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "pammal-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "paranur-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "parrys-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "peenya-1st-stage-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "peenya-2nd-stage-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "peenya-3rd-stage-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "peenya-4th-stage-transport",
+    "linkedFrom": 5
+  },
+  {
+    "folder": "perambur-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "perungalathur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "perungudi-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "pollachi-transport",
+    "linkedFrom": 111
+  },
+  {
+    "folder": "porur-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "puzhal-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "rabkavi-banhatti-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "raibag-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "rajajinagar-industrial-estate-transport",
+    "linkedFrom": 8
+  },
+  {
+    "folder": "ramdurg-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "red-hills-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "royapettah-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "royapuram-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "sadarmangala-industrial-area-transport",
+    "linkedFrom": 16
+  },
+  {
+    "folder": "saidapet-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "sandur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "sarjapura-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "saundatti-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "selaiyur-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "sembakkam-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "sendurai-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "sholinganallur-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "singaperumal-koil-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "siruguppa-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "sirumugai-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "sulur-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "t-nagar-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "t-palur-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "tambaram-transport",
+    "linkedFrom": 16
+  },
+  {
+    "folder": "tekkalakote-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "telangana-truck-transport",
+    "linkedFrom": 3
+  },
+  {
+    "folder": "terdal-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "thirumanur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "thiruporur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "thiruvanmiyur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "thoraipakkam-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "tirukalukundram-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "tirupattur-transport",
+    "linkedFrom": 238
+  },
+  {
+    "folder": "tiruvottiyur-transport",
+    "linkedFrom": 9
+  },
+  {
+    "folder": "tondiarpet-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "triplicane-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "udayarpalayam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "urapakkam-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "vadapalani-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "valparai-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "vandalur-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "vaniyambadi-test-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "varadarajanpettai-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "veerasandra-1st-stage-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "veerasandra-2nd-stage-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "veerasandra-industrial-area-transport",
+    "linkedFrom": 13
+  },
+  {
+    "folder": "velachery-transport",
+    "linkedFrom": 4
+  },
+  {
+    "folder": "vyasarpadi-transport",
+    "linkedFrom": 7
+  },
+  {
+    "folder": "washermenpet-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "yaragatti-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "yarandahalli-industrial-layout-transport",
+    "linkedFrom": 1
+  },
+  {
+    "folder": "yelahanka-old-town-transport",
+    "linkedFrom": 2
+  },
+  {
+    "folder": "yeshwanthpur-transport",
+    "linkedFrom": 8
+  }
+]

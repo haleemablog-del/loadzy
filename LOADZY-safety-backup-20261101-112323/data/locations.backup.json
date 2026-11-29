@@ -1,0 +1,145 @@
+[
+  {
+    "name": "KR Market",
+    "slug": "kr-market-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Mysuru", "Hubballi", "Hyderabad"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Mysuru", "Hubballi", "Hyderabad"],
+    "nearbyAreas": ["Chickpet", "Kalasi Palya", "City Market"],
+    "famousFor": ["Wholesale trade", "Fresh produce and flower markets"],
+    "goods": ["Vegetables", "Fruits", "Flowers", "Wholesale commercial goods"]
+  },
+  {
+    "name": "Chickpet Wholesale Market",
+    "slug": "chickpet-wholesale-market-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Mumbai", "Hyderabad", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Mumbai", "Hyderabad", "Coimbatore"],
+    "nearbyAreas": ["KR Market", "Avenue Road", "Cottonpet"],
+    "famousFor": ["Wholesale textile trade", "Traditional commercial markets"],
+    "goods": ["Textiles", "Garments", "Fabrics", "Wholesale goods"]
+  },
+  {
+    "name": "Cottonpet Wholesale Area",
+    "slug": "cottonpet-wholesale-area-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Mysuru", "Hyderabad", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Mysuru", "Hyderabad", "Coimbatore"],
+    "nearbyAreas": ["Chickpet", "KR Market", "Binnypet"],
+    "famousFor": ["Wholesale commerce", "Traditional trading businesses"],
+    "goods": ["Commercial goods", "Textiles", "Packaged goods", "General cargo"]
+  },
+  {
+    "name": "Avenue Road Commercial Area",
+    "slug": "avenue-road-commercial-area-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Mysuru", "Hyderabad", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Mysuru", "Hyderabad", "Coimbatore"],
+    "nearbyAreas": ["Chickpet", "KR Market", "Cubbonpet"],
+    "famousFor": ["Bookshops", "Wholesale and retail commerce"],
+    "goods": ["Books", "Paper products", "Stationery", "Commercial goods"]
+  },
+  {
+    "name": "SJP Road Commercial Market",
+    "slug": "sjp-road-commercial-market-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Coimbatore", "Mysuru"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Coimbatore", "Mysuru"],
+    "nearbyAreas": ["KR Market", "Avenue Road", "Chickpet"],
+    "famousFor": ["Electrical goods trading", "Hardware and machinery commerce"],
+    "goods": ["Electrical supplies", "Hardware", "Tools", "Commercial equipment"]
+  },
+  {
+    "name": "Whitefield Commercial Area",
+    "slug": "whitefield-commercial-area-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["ITPL", "Hope Farm", "Kadugodi"],
+    "famousFor": ["Commercial development", "Technology offices and retail"],
+    "goods": ["Office equipment", "Furniture", "Electronics", "Commercial goods"]
+  },
+  {
+    "name": "Marathahalli Commercial Area",
+    "slug": "marathahalli-commercial-area-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["Whitefield", "Brookefield", "Outer Ring Road"],
+    "famousFor": ["Retail businesses", "Commercial offices and residential growth"],
+    "goods": ["Furniture", "Household goods", "Electronics", "Commercial goods"]
+  },
+  {
+    "name": "International Tech Park Bengaluru (ITPL)",
+    "slug": "international-tech-park-bengaluru-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["Whitefield", "Hope Farm", "Kadugodi"],
+    "famousFor": ["Technology offices", "Business and IT operations"],
+    "goods": ["Office furniture", "IT equipment", "Electronics", "Office supplies"]
+  },
+  {
+    "name": "Whitefield EPIP Zone",
+    "slug": "whitefield-epip-zone-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["ITPL", "Whitefield", "Hope Farm"],
+    "famousFor": ["Technology and business establishments", "Commercial operations"],
+    "goods": ["IT equipment", "Electronics", "Office furniture", "Commercial cargo"]
+  },
+  {
+    "name": "Bagmane Tech Park",
+    "slug": "bagmane-tech-park-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["CV Raman Nagar", "Kaggadasapura", "Old Airport Road"],
+    "famousFor": ["Technology campuses", "Corporate offices"],
+    "goods": ["Office furniture", "Computer equipment", "Electronics", "Office supplies"]
+  },
+  {
+    "name": "Cessna Business Park",
+    "slug": "cessna-business-park-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["Outer Ring Road", "Marathahalli", "Bellandur"],
+    "famousFor": ["IT offices", "Corporate business operations"],
+    "goods": ["Office equipment", "Furniture", "Electronics", "Commercial goods"]
+  },
+  {
+    "name": "Wipro Technology Campus",
+    "slug": "wipro-technology-campus-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["Sarjapur Road", "Electronic City", "Bellandur"],
+    "famousFor": ["Technology campus", "IT and corporate operations"],
+    "goods": ["IT equipment", "Office furniture", "Electronics", "Office supplies"]
+  },
+  {
+    "name": "Biocon Campus",
+    "slug": "biocon-campus-transport",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "routes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "returnRoutes": ["Bengaluru", "Chennai", "Hyderabad", "Mysuru", "Coimbatore"],
+    "nearbyAreas": ["Bommasandra", "Jigani", "Electronic City"],
+    "famousFor": ["Biotechnology", "Life sciences and pharmaceutical research"],
+    "goods": ["Laboratory equipment", "Packaging materials", "Office supplies", "Approved commercial cargo"]
+  }
+]

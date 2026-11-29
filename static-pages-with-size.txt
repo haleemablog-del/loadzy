@@ -1,0 +1,271 @@
+﻿
+   KB FullName                                                                      
+   -- --------                                                                      
+61.45 F:\HALEEMA\loadzy\app\page.tsx                                                
+ 49.7 F:\HALEEMA\loadzy\app\puducherry-transport\page.tsx                           
+45.13 F:\HALEEMA\loadzy\app\bengaluru-urban-transport\page.tsx                      
+39.64 F:\HALEEMA\loadzy\app\vaniyambadi-test-transport\page.tsx                     
+39.27 F:\HALEEMA\loadzy\app\tirupattur-transport\page.tsx                           
+37.55 F:\HALEEMA\loadzy\app\bengaluru-transport\page.tsx                            
+31.77 F:\HALEEMA\loadzy\app\bengaluru-anekal-transport\page.tsx                     
+31.52 F:\HALEEMA\loadzy\app\bengaluru-industrial-hubs-transport\page.tsx            
+31.38 F:\HALEEMA\loadzy\app\bengaluru-central-transport\page.tsx                    
+31.37 F:\HALEEMA\loadzy\app\kogilu-transport\page.tsx                               
+31.26 F:\HALEEMA\loadzy\app\kumbalgodu-industrial-area-transport\page.tsx           
+31.23 F:\HALEEMA\loadzy\app\bengaluru-east-transport\page.tsx                       
+31.15 F:\HALEEMA\loadzy\app\bengaluru-west-transport\page.tsx                       
+ 31.1 F:\HALEEMA\loadzy\app\bengaluru-south-transport\page.tsx                      
+ 30.9 F:\HALEEMA\loadzy\app\bommasandra-4th-stage-transport\page.tsx                
+30.78 F:\HALEEMA\loadzy\app\bommasandra-jigani-link-road-transport\page.tsx         
+30.75 F:\HALEEMA\loadzy\app\kumbalgodu-3rd-phase-industrial-area-transport\page.tsx 
+30.67 F:\HALEEMA\loadzy\app\bommasandra-3rd-stage-transport\page.tsx                
+30.62 F:\HALEEMA\loadzy\app\rajajinagar-industrial-estate-transport\page.tsx        
+30.35 F:\HALEEMA\loadzy\app\peenya-4th-stage-transport\page.tsx                     
+30.34 F:\HALEEMA\loadzy\app\electronic-city-phase-3-transport\page.tsx              
+30.34 F:\HALEEMA\loadzy\app\kumbalgodu-2nd-phase-industrial-area-transport\page.tsx 
+30.29 F:\HALEEMA\loadzy\app\peenya-2nd-stage-transport\page.tsx                     
+30.26 F:\HALEEMA\loadzy\app\ngef-industrial-estate-transport\page.tsx               
+30.21 F:\HALEEMA\loadzy\app\hoskote-industrial-area-transport\page.tsx              
+ 30.2 F:\HALEEMA\loadzy\app\peenya-3rd-stage-transport\page.tsx                     
+30.19 F:\HALEEMA\loadzy\app\bengaluru-north-transport\page.tsx                      
+30.13 F:\HALEEMA\loadzy\app\jigani-1st-phase-transport\page.tsx                     
+30.11 F:\HALEEMA\loadzy\app\electronic-city-industrial-area-transport\page.tsx      
+ 30.1 F:\HALEEMA\loadzy\app\bagalkote-transport\page.tsx                            
+30.08 F:\HALEEMA\loadzy\app\veerasandra-1st-stage-transport\page.tsx                
+30.01 F:\HALEEMA\loadzy\app\maragondahalli-transport\page.tsx                       
+   30 F:\HALEEMA\loadzy\app\veerasandra-industrial-area-transport\page.tsx          
+29.99 F:\HALEEMA\loadzy\app\bommasandra-1st-stage-transport\page.tsx                
+29.93 F:\HALEEMA\loadzy\app\jigani-2nd-phase-transport\page.tsx                     
+29.92 F:\HALEEMA\loadzy\app\veerasandra-2nd-stage-transport\page.tsx                
+29.85 F:\HALEEMA\loadzy\app\hoovina-hadagali-transport\page.tsx                     
+29.85 F:\HALEEMA\loadzy\app\kamakshipalya-industrial-area-transport\page.tsx        
+29.74 F:\HALEEMA\loadzy\app\sarjapura-transport\page.tsx                            
+29.68 F:\HALEEMA\loadzy\app\bommasandra-2nd-stage-transport\page.tsx                
+29.68 F:\HALEEMA\loadzy\app\kadigenahalli-transport\page.tsx                        
+29.63 F:\HALEEMA\loadzy\app\electronic-city-transport\page.tsx                      
+29.59 F:\HALEEMA\loadzy\app\dommasandra-transport\page.tsx                          
+29.51 F:\HALEEMA\loadzy\app\doddanekkundi-phase-1-industrial-area-transport\page.tsx
+29.45 F:\HALEEMA\loadzy\app\kadugodi-industrial-area-transport\page.tsx             
+29.42 F:\HALEEMA\loadzy\app\peenya-1st-stage-transport\page.tsx                     
+29.28 F:\HALEEMA\loadzy\app\doddanekkundi-industrial-area-transport\page.tsx        
+29.27 F:\HALEEMA\loadzy\app\madanayakanahalli-transport\page.tsx                    
+29.26 F:\HALEEMA\loadzy\app\belagavi-transport\page.tsx                             
+29.22 F:\HALEEMA\loadzy\app\bengaluru-it-park-transport\page.tsx                    
+29.18 F:\HALEEMA\loadzy\app\kumbalgodu-1st-phase-industrial-area-transport\page.tsx 
+29.12 F:\HALEEMA\loadzy\app\aerospace-sez-transport\page.tsx                        
+   29 F:\HALEEMA\loadzy\app\doddanekkundi-phase-2-industrial-area-transport\page.tsx
+28.97 F:\HALEEMA\loadzy\app\dyavasandra-1st-phase-industrial-area-transport\page.tsx
+28.93 F:\HALEEMA\loadzy\app\yeshwanthpur-transport\page.tsx                         
+28.86 F:\HALEEMA\loadzy\app\rabkavi-banhatti-transport\page.tsx                     
+28.84 F:\HALEEMA\loadzy\app\kerur-transport\page.tsx                                
+28.83 F:\HALEEMA\loadzy\app\chennai-transport\page.tsx                              
+ 28.8 F:\HALEEMA\loadzy\app\epip-2nd-phase-industrial-area-transport\page.tsx       
+28.78 F:\HALEEMA\loadzy\app\dyavasandra-industrial-area-transport\page.tsx          
+28.66 F:\HALEEMA\loadzy\app\chikkabidarakallu-transport\page.tsx                    
+28.62 F:\HALEEMA\loadzy\app\guledgudda-transport\page.tsx                           
+28.58 F:\HALEEMA\loadzy\app\terdal-transport\page.tsx                               
+28.56 F:\HALEEMA\loadzy\app\maruthi-industrial-estate-whitefield-transport\page.tsx 
+28.55 F:\HALEEMA\loadzy\app\muttugadahalli-industrial-estate-transport\page.tsx     
+28.53 F:\HALEEMA\loadzy\app\dyavasandra-2nd-phase-industrial-area-transport\page.tsx
+28.38 F:\HALEEMA\loadzy\app\doddakannelli-technology-business-hub-transport\page.tsx
+28.36 F:\HALEEMA\loadzy\app\mahalingpur-transport\page.tsx                          
+28.36 F:\HALEEMA\loadzy\app\export-oriented-industrial-zone-transport\page.tsx      
+ 28.3 F:\HALEEMA\loadzy\app\ballari-transport\page.tsx                              
+28.14 F:\HALEEMA\loadzy\app\chikkodi-transport\page.tsx                             
+28.04 F:\HALEEMA\loadzy\app\kachanayakanahalli-sub-layout-transport\page.tsx        
+27.92 F:\HALEEMA\loadzy\app\bailhongal-transport\page.tsx                           
+ 27.9 F:\HALEEMA\loadzy\app\admin\drivers\page.tsx                                  
+27.76 F:\HALEEMA\loadzy\app\bidar-transport\page.tsx                                
+27.74 F:\HALEEMA\loadzy\app\sadarmangala-industrial-area-transport\page.tsx         
+27.49 F:\HALEEMA\loadzy\app\yarandahalli-industrial-layout-transport\page.tsx       
+27.41 F:\HALEEMA\loadzy\app\siruguppa-transport\page.tsx                            
+27.33 F:\HALEEMA\loadzy\app\tekkalakote-transport\page.tsx                          
+ 27.3 F:\HALEEMA\loadzy\app\epip-1st-phase-industrial-area-transport\page.tsx       
+27.15 F:\HALEEMA\loadzy\app\sandur-transport\page.tsx                               
+27.07 F:\HALEEMA\loadzy\app\hukkeri-transport\page.tsx                              
+27.05 F:\HALEEMA\loadzy\app\gokak-transport\page.tsx                                
+27.02 F:\HALEEMA\loadzy\app\jamkhandi-transport\page.tsx                            
+26.94 F:\HALEEMA\loadzy\app\truck-guide\page.tsx                                    
+26.92 F:\HALEEMA\loadzy\app\kattigenahalli-transport\page.tsx                       
+26.88 F:\HALEEMA\loadzy\app\hunasamaranahalli-transport\page.tsx                    
+26.88 F:\HALEEMA\loadzy\app\yaragatti-transport\page.tsx                            
+26.86 F:\HALEEMA\loadzy\app\mudalagi-transport\page.tsx                             
+26.85 F:\HALEEMA\loadzy\app\kagwad-transport\page.tsx                               
+26.84 F:\HALEEMA\loadzy\app\manyata-tech-park-transport\page.tsx                    
+26.76 F:\HALEEMA\loadzy\app\athani-transport\page.tsx                               
+26.71 F:\HALEEMA\loadzy\app\coimbatore-transport\page.tsx                           
+26.62 F:\HALEEMA\loadzy\app\yelahanka-old-town-transport\page.tsx                   
+26.59 F:\HALEEMA\loadzy\app\basavakalyan-transport\page.tsx                         
+26.56 F:\HALEEMA\loadzy\app\sirumugai-transport\page.tsx                            
+26.47 F:\HALEEMA\loadzy\app\humnabad-transport\page.tsx                             
+26.41 F:\HALEEMA\loadzy\app\ramdurg-transport\page.tsx                              
+ 26.4 F:\HALEEMA\loadzy\app\pollachi-transport\page.tsx                             
+26.37 F:\HALEEMA\loadzy\app\khanapur-transport\page.tsx                             
+ 26.3 F:\HALEEMA\loadzy\app\bhalki-transport\page.tsx                               
+ 26.3 F:\HALEEMA\loadzy\app\sendurai-transport\page.tsx                             
+26.28 F:\HALEEMA\loadzy\app\mudhol-transport\page.tsx                               
+26.28 F:\HALEEMA\loadzy\app\nagawara-transport\page.tsx                             
+26.26 F:\HALEEMA\loadzy\app\jayankondam-transport\page.tsx                          
+26.11 F:\HALEEMA\loadzy\app\urapakkam-transport\page.tsx                            
+26.08 F:\HALEEMA\loadzy\app\ariyalur-transport\page.tsx                             
+25.82 F:\HALEEMA\loadzy\app\madukkarai-transport\page.tsx                           
+25.79 F:\HALEEMA\loadzy\app\valparai-transport\page.tsx                             
+25.72 F:\HALEEMA\loadzy\app\karamadai-transport\page.tsx                            
+25.71 F:\HALEEMA\loadzy\app\royapettah-transport\page.tsx                           
+25.64 F:\HALEEMA\loadzy\app\madurantakam-transport\page.tsx                         
+25.62 F:\HALEEMA\loadzy\app\annur-transport\page.tsx                                
+25.57 F:\HALEEMA\loadzy\app\sulur-transport\page.tsx                                
+25.52 F:\HALEEMA\loadzy\app\thiruporur-transport\page.tsx                           
+25.52 F:\HALEEMA\loadzy\app\saundatti-transport\page.tsx                            
+25.51 F:\HALEEMA\loadzy\app\thirumanur-transport\page.tsx                           
+25.49 F:\HALEEMA\loadzy\app\singaperumal-koil-transport\page.tsx                    
+25.48 F:\HALEEMA\loadzy\app\karunguzhi-transport\page.tsx                           
+25.48 F:\HALEEMA\loadzy\app\maraimalai-nagar-transport\page.tsx                     
+25.46 F:\HALEEMA\loadzy\app\acharapakkam-transport\page.tsx                         
+25.45 F:\HALEEMA\loadzy\app\kittur-transport\page.tsx                               
+25.44 F:\HALEEMA\loadzy\app\udayarpalayam-transport\page.tsx                        
+25.41 F:\HALEEMA\loadzy\app\karumathampatti-transport\page.tsx                      
+25.41 F:\HALEEMA\loadzy\app\aurad-transport\page.tsx                                
+ 25.4 F:\HALEEMA\loadzy\app\mylapore-transport\page.tsx                             
+25.37 F:\HALEEMA\loadzy\app\varadarajanpettai-transport\page.tsx                    
+25.37 F:\HALEEMA\loadzy\app\cheyyur-transport\page.tsx                              
+25.36 F:\HALEEMA\loadzy\app\mettupalayam-transport\page.tsx                         
+25.32 F:\HALEEMA\loadzy\app\tirukalukundram-transport\page.tsx                      
+ 25.3 F:\HALEEMA\loadzy\app\vandalur-transport\page.tsx                             
+25.28 F:\HALEEMA\loadzy\app\mount-road-transport\page.tsx                           
+25.27 F:\HALEEMA\loadzy\app\triplicane-transport\page.tsx                           
+25.27 F:\HALEEMA\loadzy\app\perungalathur-transport\page.tsx                        
+25.23 F:\HALEEMA\loadzy\app\hungund-transport\page.tsx                              
+25.14 F:\HALEEMA\loadzy\app\guduvanchery-transport\page.tsx                         
+25.11 F:\HALEEMA\loadzy\app\kurugodu-transport\page.tsx                             
+24.97 F:\HALEEMA\loadzy\app\bengaluru-aerospace-park-transport\page.tsx             
+24.96 F:\HALEEMA\loadzy\app\andimadam-transport\page.tsx                            
+24.96 F:\HALEEMA\loadzy\app\t-palur-transport\page.tsx                              
+24.91 F:\HALEEMA\loadzy\app\tambaram-transport\page.tsx                             
+24.89 F:\HALEEMA\loadzy\app\vadapalani-transport\page.tsx                           
+24.77 F:\HALEEMA\loadzy\app\keezhapalur-transport\page.tsx                          
+24.73 F:\HALEEMA\loadzy\app\koyambedu-transport\page.tsx                            
+24.72 F:\HALEEMA\loadzy\app\kodambakkam-transport\page.tsx                          
+24.53 F:\HALEEMA\loadzy\app\irungattukottai-transport\page.tsx                      
+ 24.5 F:\HALEEMA\loadzy\app\pallavaram-transport\page.tsx                           
+24.45 F:\HALEEMA\loadzy\app\kamalnagar-transport\page.tsx                           
+24.44 F:\HALEEMA\loadzy\app\hulsur-transport\page.tsx                               
+24.44 F:\HALEEMA\loadzy\app\bilgi-transport\page.tsx                                
+24.38 F:\HALEEMA\loadzy\app\chitguppa-transport\page.tsx                            
+24.36 F:\HALEEMA\loadzy\app\nungambakkam-transport\page.tsx                         
+24.35 F:\HALEEMA\loadzy\app\hallikheda-transport\page.tsx                           
+24.25 F:\HALEEMA\loadzy\app\anna-nagar-transport\page.tsx                           
+24.22 F:\HALEEMA\loadzy\app\perungudi-transport\page.tsx                            
+24.22 F:\HALEEMA\loadzy\app\badami-transport\page.tsx                               
+24.17 F:\HALEEMA\loadzy\app\velachery-transport\page.tsx                            
+24.15 F:\HALEEMA\loadzy\app\raibag-transport\page.tsx                               
+24.14 F:\HALEEMA\loadzy\app\aminjikarai-transport\page.tsx                          
+24.11 F:\HALEEMA\loadzy\app\george-town-transport\page.tsx                          
+24.07 F:\HALEEMA\loadzy\app\sholinganallur-transport\page.tsx                       
+24.04 F:\HALEEMA\loadzy\app\thoraipakkam-transport\page.tsx                         
+24.03 F:\HALEEMA\loadzy\app\kampli-transport\page.tsx                               
+24.03 F:\HALEEMA\loadzy\app\iyyappanthangal-transport\page.tsx                      
+   24 F:\HALEEMA\loadzy\app\nippani-transport\page.tsx                              
+23.97 F:\HALEEMA\loadzy\app\besant-nagar-transport\page.tsx                         
+23.89 F:\HALEEMA\loadzy\app\thiruvanmiyur-transport\page.tsx                        
+23.88 F:\HALEEMA\loadzy\app\pallikaranai-transport\page.tsx                         
+23.87 F:\HALEEMA\loadzy\app\egmore-transport\page.tsx                               
+23.84 F:\HALEEMA\loadzy\app\medavakkam-transport\page.tsx                           
+23.83 F:\HALEEMA\loadzy\app\t-nagar-transport\page.tsx                              
+23.82 F:\HALEEMA\loadzy\app\pammal-transport\page.tsx                               
+23.81 F:\HALEEMA\loadzy\app\adyar-transport\page.tsx                                
+23.81 F:\HALEEMA\loadzy\app\kelambakkam-transport\page.tsx                          
+23.77 F:\HALEEMA\loadzy\app\mogappair-transport\page.tsx                            
+23.77 F:\HALEEMA\loadzy\app\saidapet-transport\page.tsx                             
+23.74 F:\HALEEMA\loadzy\app\nolambur-transport\page.tsx                             
+23.71 F:\HALEEMA\loadzy\app\guindy-transport\page.tsx                               
+ 23.7 F:\HALEEMA\loadzy\app\kilpauk-transport\page.tsx                              
+23.67 F:\HALEEMA\loadzy\app\selaiyur-transport\page.tsx                             
+23.67 F:\HALEEMA\loadzy\app\anakaputhur-transport\page.tsx                          
+23.61 F:\HALEEMA\loadzy\app\porur-transport\page.tsx                                
+23.56 F:\HALEEMA\loadzy\app\ambattur-transport\page.tsx                             
+ 23.5 F:\HALEEMA\loadzy\app\washermenpet-transport\page.tsx                         
+23.44 F:\HALEEMA\loadzy\app\parrys-transport\page.tsx                               
+23.17 F:\HALEEMA\loadzy\app\chengalpattu-transport\page.tsx                         
+23.09 F:\HALEEMA\loadzy\app\admin\bookings\page.tsx                                 
+22.66 F:\HALEEMA\loadzy\app\telangana-truck-transport\page.tsx                      
+ 22.3 F:\HALEEMA\loadzy\app\ilkal-transport\page.tsx                                
+22.25 F:\HALEEMA\loadzy\app\irugur-transport\page.tsx                               
+21.98 F:\HALEEMA\loadzy\app\karnataka-truck-transport\page.tsx                      
+21.56 F:\HALEEMA\loadzy\app\iti-industrial-estate-mahadevapura-transport\page.tsx   
+21.37 F:\HALEEMA\loadzy\app\chromepet-transport\page.tsx                            
+21.35 F:\HALEEMA\loadzy\app\admin\page.tsx                                          
+20.78 F:\HALEEMA\loadzy\app\kerala-truck-transport\page.tsx                         
+20.17 F:\HALEEMA\loadzy\app\hardware-park-transport\page.tsx                        
+ 19.7 F:\HALEEMA\loadzy\app\andhra-pradesh-truck-transport\page.tsx                 
+ 19.4 F:\HALEEMA\loadzy\app\puducherry-truck-transport\page.tsx                     
+18.62 F:\HALEEMA\loadzy\app\routes\[from]\[to]\page.tsx                             
+18.19 F:\HALEEMA\loadzy\app\truck-transport-charges-tamil-nadu\page.tsx             
+18.13 F:\HALEEMA\loadzy\app\admin\loads\page.tsx                                    
+15.25 F:\HALEEMA\loadzy\app\truck-rates\page.tsx                                    
+13.92 F:\HALEEMA\loadzy\app\how-truck-freight-prices-are-calculated\page.tsx        
+13.37 F:\HALEEMA\loadzy\app\tamil-nadu\[district]\[location]\page.tsx               
+13.29 F:\HALEEMA\loadzy\app\kanchipuram-transport\page.tsx                          
+13.02 F:\HALEEMA\loadzy\app\contact\page.tsx                                        
+12.99 F:\HALEEMA\loadzy\app\commercial-transport\page.tsx                           
+12.95 F:\HALEEMA\loadzy\app\full-load-vs-part-load\page.tsx                         
+12.59 F:\HALEEMA\loadzy\app\admin\delivery-history\page.tsx                         
+12.52 F:\HALEEMA\loadzy\app\interstate-truck-transport-guide\page.tsx               
+12.05 F:\HALEEMA\loadzy\app\admin\orders\page.tsx                                   
+12.01 F:\HALEEMA\loadzy\app\packers-movers\page.tsx                                 
+11.99 F:\HALEEMA\loadzy\app\truck-booking-guide\page.tsx                            
+11.97 F:\HALEEMA\loadzy\app\madhavaram-transport\page.tsx                           
+11.92 F:\HALEEMA\loadzy\app\tiruvottiyur-transport\page.tsx                         
+11.91 F:\HALEEMA\loadzy\app\how-to-choose-the-right-truck\page.tsx                  
+ 11.9 F:\HALEEMA\loadzy\app\commercial-goods-transport-guide\page.tsx               
+ 11.9 F:\HALEEMA\loadzy\app\house-shifting-truck-guide\page.tsx                     
+11.77 F:\HALEEMA\loadzy\app\industrial-transport-guide\page.tsx                     
+11.57 F:\HALEEMA\loadzy\app\mobile-app\page.tsx                                     
+11.52 F:\HALEEMA\loadzy\app\manali-transport\page.tsx                               
+11.49 F:\HALEEMA\loadzy\app\return-load-transport-guide\page.tsx                    
+11.49 F:\HALEEMA\loadzy\app\load-search\page.tsx                                    
+11.35 F:\HALEEMA\loadzy\app\routes\page.tsx                                         
+11.14 F:\HALEEMA\loadzy\app\industrial-transport\page.tsx                           
+11.12 F:\HALEEMA\loadzy\app\admin\load-requests\page.tsx                            
+11.07 F:\HALEEMA\loadzy\app\fruits-vegetables\page.tsx                              
+11.04 F:\HALEEMA\loadzy\app\part-load\page.tsx                                      
+10.95 F:\HALEEMA\loadzy\app\jolarpettai-transport\page.tsx                          
+10.75 F:\HALEEMA\loadzy\app\about\page.tsx                                          
+ 10.3 F:\HALEEMA\loadzy\app\track-shipment\page.tsx                                 
+ 9.49 F:\HALEEMA\loadzy\app\house-shifting\page.tsx                                 
+ 9.16 F:\HALEEMA\loadzy\app\services\page.tsx                                       
+ 9.01 F:\HALEEMA\loadzy\app\bangalore-transport\page.tsx                            
+ 8.97 F:\HALEEMA\loadzy\app\full-load\page.tsx                                      
+ 8.61 F:\HALEEMA\loadzy\app\tamil-nadu\[district]\page.tsx                          
+ 8.41 F:\HALEEMA\loadzy\app\drive-with-loadzy\page.tsx                              
+ 8.37 F:\HALEEMA\loadzy\app\ennore-transport\page.tsx                               
+ 8.35 F:\HALEEMA\loadzy\app\kodungaiyur-transport\page.tsx                          
+ 8.31 F:\HALEEMA\loadzy\app\perambur-transport\page.tsx                             
+ 8.28 F:\HALEEMA\loadzy\app\tondiarpet-transport\page.tsx                           
+ 8.25 F:\HALEEMA\loadzy\app\royapuram-transport\page.tsx                            
+ 8.24 F:\HALEEMA\loadzy\app\red-hills-transport\page.tsx                            
+ 8.21 F:\HALEEMA\loadzy\app\kathivakkam-transport\page.tsx                          
+ 8.21 F:\HALEEMA\loadzy\app\vyasarpadi-transport\page.tsx                           
+ 8.14 F:\HALEEMA\loadzy\app\east-tambaram-transport\page.tsx                        
+ 8.07 F:\HALEEMA\loadzy\app\puzhal-transport\page.tsx                               
+ 7.77 F:\HALEEMA\loadzy\app\karnataka\page.tsx                                      
+ 7.48 F:\HALEEMA\loadzy\app\admin\reviews\page.tsx                                  
+ 6.75 F:\HALEEMA\loadzy\app\mudichur-transport\page.tsx                             
+ 6.72 F:\HALEEMA\loadzy\app\sembakkam-transport\page.tsx                            
+ 6.59 F:\HALEEMA\loadzy\app\paranur-transport\page.tsx                              
+ 6.58 F:\HALEEMA\loadzy\app\padalam-transport\page.tsx                              
+  6.5 F:\HALEEMA\loadzy\app\tamil-nadu\page.tsx                                     
+ 5.85 F:\HALEEMA\loadzy\app\admin\leads\page.tsx                                    
+  5.2 F:\HALEEMA\loadzy\app\terms\page.tsx                                          
+ 5.19 F:\HALEEMA\loadzy\app\privacy\page.tsx                                        
+ 4.95 F:\HALEEMA\loadzy\app\reviews\submit\page.tsx                                 
+  4.5 F:\HALEEMA\loadzy\app\ape-auto\page.tsx                                       
+ 3.62 F:\HALEEMA\loadzy\app\reviews\page.tsx                                        
+ 3.39 F:\HALEEMA\loadzy\app\andhra-pradesh\page.tsx                                 
+ 3.36 F:\HALEEMA\loadzy\app\telangana\page.tsx                                      
+ 3.33 F:\HALEEMA\loadzy\app\kerala\page.tsx                                         
+ 2.72 F:\HALEEMA\loadzy\app\admin\login\page.tsx                                    
+ 1.94 F:\HALEEMA\loadzy\app\routes\major-tamil-nadu\page.tsx                        
+ 0.42 F:\HALEEMA\loadzy\app\truck-owner\page.tsx                                    
+
+

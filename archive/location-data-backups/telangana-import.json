@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Adilabad",
+    "slug": "adilabad-district-transport",
+    "state": "Telangana",
+    "district": "Adilabad",
+    "routes": ["Adilabad", "Boath", "Ichoda", "Jainad", "Utnoor", "Bus Station Area Adilabad", "Market Yard Adilabad", "Industrial Area Verify Adilabad", "Adilabad Railway Station Area Adilabad", "Bhadradri Kothagudem", "Aswaraopeta", "Bhadrachalam", "Kothagudem", "Manuguru", "Palvancha", "Yellandu", "Market Yard Kothagudem", "Kothagudem Thermal Power Station Area Kothagudem", "Palvancha Industrial Area Kothagudem", "Kothagudem Railway Station Area Kothagudem", "Singareni Collieries Area Manuguru", "Manuguru Railway Station Area Manuguru", "Market Area Palvancha", "Industrial Area Palvancha", "Coal Mining Area Yellandu"],
+    "returnRoutes": ["Railway Station Area Yellandu", "Hanumakonda District", "Dharmasagar", "Hanumakonda", "Kazipet Hanumakonda", "Velair", "Kazipet Junction Railway Hub Kazipet Kazipet Hanumakonda", "Railway Workshop Area Kazipet Kazipet Hanumakonda", "Hyderabad District", "Charminar", "Hyderabad", "Secunderabad", "Serilingampally", "Begumpet Airport Area Hyderabad", "Jbs Bus Terminal Hyderabad", "Mgbs Bus Terminal Hyderabad", "Begum Bazaar Hyderabad", "General Bazaar Hyderabad", "Sultan Bazaar Hyderabad", "Balanagar Industrial Area Hyderabad", "Cherlapally Industrial Area Hyderabad", "Jeedimetla Industrial Estate Hyderabad", "Kattedan Industrial Area Hyderabad", "Nacharam Industrial Area Hyderabad", "Sanathnagar Industrial Area Hyderabad"],
+    "nearbyAreas": ["Adilabad", "Boath", "Ichoda", "Jainad", "Utnoor"],
+    "famousFor": ["Agriculture, local commerce and regional goods movement; verify district-specific profile"],
+    "goods": ["Potential goods and sectors require local verification"],
+    "batchTag": "telangana-2026-11",
+    "recordLevel": "District",
+    "verificationStatus": "District name verified against Telangana portal; local facts need checking",
+    "publishingStatus": "Planning",
+    "sourceSuggestedSlug": "adilabad-transport"
+  },
+  {
+    "name": "Adilabad",
+    "slug": "adilabad-transport",
+    "state": "Telangana",
+    "district": "Adilabad",
+    "routes": ["Boath", "Ichoda", "Jainad", "Utnoor", "Bus Station Area Adilabad", "Market Yard Adilabad", "Industrial Area Verify Adilabad", "Adilabad Railway Station Area Adilabad", "Bhadradri Kothagudem", "Aswaraopeta", "Bhadrachalam", "Kothagudem", "Manuguru", "Palvancha", "Yellandu", "Market Yard Kothagudem", "Kothagudem Thermal Power Station Area Kothagudem", "Palvancha Industrial Area Kothagudem", "Kothagudem Railway Station Area Kothagudem", "Singareni Collieries Area Manuguru", "Manuguru Railway Station Area Manuguru", "Market Area Palvancha", "Industrial Area Palvancha", "Coal Mining Area Yellandu", "Railway Station Area Yellandu"],
+    "returnRoutes": ["Hanumakonda District", "Dharmasagar", "Hanumakonda", "Kazipet Hanumakonda", "Velair", "Kazipet Junction Railway Hub Kazipet Kazipet Hanumakonda", "Railway Workshop Area Kazipet Kazipet Hanumakonda", "Hyderabad District", "Charminar", "Hyderabad", "Secunderabad", "Serilingampally", "Begumpet Airport Area Hyderabad", "Jbs Bus Terminal Hyderabad", "Mgbs Bus Terminal Hyderabad", "Begum Bazaar Hyderabad", "General Bazaar Hyderabad", "Sultan Bazaar Hyderabad", "Balanagar Industrial Area Hyderabad", "Cherlapally Industrial Area Hyderabad", "Jeedimetla Industrial Estate Hyderabad", "Kattedan Industrial Area Hyderabad", "Nacharam Industrial Area Hyderabad", "Sanathnagar Industrial Area Hyderabad", "Uppal Industrial Area Hyderabad"],
+    "nearbyAreas": ["Bus Station Area Adilabad", "Market Yard Adilabad", "Industrial Area Verify Adilabad", "Adilabad Railway Station Area Adilabad"],
+    "famousFor": ["Local markets, agriculture and regional commerce; verify town-level activity"],
+    "goods": ["Potential agricultural produce, commercial freight, household goods and local industrial products; verify demand"],
+    "batchTag": "telangana-2026-11",
+    "recordLevel": "City / Town",
+    "verificationStatus": "Needs town and district-boundary verification",
+    "publishingStatus": "Planning",
+    "sourceSuggestedSlug": "adilabad-transport"
+  }
+  ,
+{
+  "name": "Boath",
+  "slug": "boath-transport",
+  "state": "Telangana",
+  "district": "Adilabad",
+  "routes": [
+    "Ichoda", "Jainad", "Utnoor", "Bus Station Area Adilabad",
+    "Market Yard Adilabad", "Industrial Area Verify Adilabad",
+    "Adilabad Railway Station Area Adilabad", "Bhadradri Kothagudem",
+    "Aswaraopeta", "Bhadrachalam", "Kothagudem", "Manuguru",
+    "Palvancha", "Yellandu", "Market Yard Kothagudem",
+    "Kothagudem Thermal Power Station Area Kothagudem",
+    "Palvancha Industrial Area Kothagudem",
+    "Kothagudem Railway Station Area Kothagudem",
+    "Singareni Collieries Area Manuguru",
+    "Manuguru Railway Station Area Manuguru",
+    "Market Area Palvancha", "Industrial Area Palvancha",
+    "Coal Mining Area Yellandu", "Railway Station Area Yellandu",
+    "Hanumakonda District"
+  ],
+  "returnRoutes": [
+    "Dharmasagar", "Hanumakonda", "Kazipet Hanumakonda", "Velair",
+    "Kazipet Junction Railway Hub Kazipet Kazipet Hanumakonda",
+    "Railway Workshop Area Kazipet Kazipet Hanumakonda",
+    "Hyderabad District", "Charminar", "Hyderabad", "Secunderabad",
+    "Serilingampally", "Begumpet Airport Area Hyderabad",
+    "Jbs Bus Terminal Hyderabad", "Mgbs Bus Terminal Hyderabad",
+    "Begum Bazaar Hyderabad", "General Bazaar Hyderabad",
+    "Sultan Bazaar Hyderabad", "Balanagar Industrial Area Hyderabad",
+    "Cherlapally Industrial Area Hyderabad",
+    "Jeedimetla Industrial Estate Hyderabad",
+    "Kattedan Industrial Area Hyderabad",
+    "Nacharam Industrial Area Hyderabad",
+    "Sanathnagar Industrial Area Hyderabad",
+    "Uppal Industrial Area Hyderabad", "Abids Hyderabad"
+  ],
+  "nearbyAreas": ["Adilabad", "Ichoda", "Jainad", "Utnoor"],
+  "famousFor": [
+    "Local markets, agriculture and regional commerce; verify town-level activity"
+  ],
+  "goods": [
+    "Potential agricultural produce, commercial freight, household goods and local industrial products; verify demand"
+  ],
+  "batchTag": "telangana-2026-11",
+  "recordLevel": "City / Town",
+  "verificationStatus": "Needs town and district-boundary verification",
+  "publishingStatus": "Planning",
+  "sourceSuggestedSlug": "boath-transport"
+},
+{
+  "name": "Ichoda",
+  "slug": "ichoda-transport",
+  "state": "Telangana",
+  "district": "Adilabad",
+  "routes": [
+    "Jainad", "Utnoor", "Bus Station Area Adilabad",
+    "Market Yard Adilabad", "Industrial Area Verify Adilabad",
+    "Adilabad Railway Station Area Adilabad", "Bhadradri Kothagudem",
+    "Aswaraopeta", "Bhadrachalam", "Kothagudem", "Manuguru",
+    "Palvancha", "Yellandu", "Market Yard Kothagudem",
+    "Kothagudem Thermal Power Station Area Kothagudem",
+    "Palvancha Industrial Area Kothagudem",
+    "Kothagudem Railway Station Area Kothagudem",
+    "Singareni Collieries Area Manuguru",
+    "Manuguru Railway Station Area Manuguru",
+    "Market Area Palvancha", "Industrial Area Palvancha",
+    "Coal Mining Area Yellandu", "Railway Station Area Yellandu",
+    "Hanumakonda District", "Dharmasagar"
+  ],
+  "returnRoutes": [
+    "Hanumakonda", "Kazipet Hanumakonda", "Velair",
+    "Kazipet Junction Railway Hub Kazipet Kazipet Hanumakonda",
+    "Railway Workshop Area Kazipet Kazipet Hanumakonda",
+    "Hyderabad District", "Charminar", "Hyderabad", "Secunderabad",
+    "Serilingampally", "Begumpet Airport Area Hyderabad",
+    "Jbs Bus Terminal Hyderabad", "Mgbs Bus Terminal Hyderabad",
+    "Begum Bazaar Hyderabad", "General Bazaar Hyderabad",
+    "Sultan Bazaar Hyderabad", "Balanagar Industrial Area Hyderabad",
+    "Cherlapally Industrial Area Hyderabad",
+    "Jeedimetla Industrial Estate Hyderabad",
+    "Kattedan Industrial Area Hyderabad",
+    "Nacharam Industrial Area Hyderabad",
+    "Sanathnagar Industrial Area Hyderabad",
+    "Uppal Industrial Area Hyderabad", "Abids Hyderabad",
+    "Ameerpet Hyderabad"
+  ],
+  "nearbyAreas": ["Adilabad", "Boath", "Jainad", "Utnoor"],
+  "famousFor": [
+    "Local markets, agriculture and regional commerce; verify town-level activity"
+  ],
+  "goods": [
+    "Potential agricultural produce, commercial freight, household goods and local industrial products; verify demand"
+  ],
+  "batchTag": "telangana-2026-11",
+  "recordLevel": "City / Town",
+  "verificationStatus": "Needs town and district-boundary verification",
+  "publishingStatus": "Planning",
+  "sourceSuggestedSlug": "ichoda-transport"
+}
+]

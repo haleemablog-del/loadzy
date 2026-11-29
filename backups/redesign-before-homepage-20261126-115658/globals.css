@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0b1f3a;
+
+  --loadzy-navy: #0b2a4a;
+  --loadzy-navy-dark: #071b33;
+  --loadzy-teal: #08c7b5;
+  --loadzy-cyan: #18b8f2;
+  --loadzy-yellow: #ffc400;
+  --loadzy-black: #111827;
+  --loadzy-silver: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--loadzy-teal);
+  color: #ffffff;
+}

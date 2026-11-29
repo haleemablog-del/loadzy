@@ -1,0 +1,873 @@
+[
+  {
+    "folder": "acharapakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "adyar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "aerospace-sez-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ambattur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "aminjikarai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "anakaputhur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "andhra-pradesh-truck-transport",
+    "candidates": []
+  },
+  {
+    "folder": "andimadam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "anna-nagar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "annur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ariyalur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "athani-transport",
+    "candidates": []
+  },
+  {
+    "folder": "aurad-transport",
+    "candidates": []
+  },
+  {
+    "folder": "badami-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bagalkote-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bailhongal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ballari-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bangalore-transport",
+    "candidates": []
+  },
+  {
+    "folder": "basavakalyan-transport",
+    "candidates": []
+  },
+  {
+    "folder": "belagavi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-aerospace-park-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-anekal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-central-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-east-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-industrial-hubs-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-it-park-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-north-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-south-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-transport",
+    "candidates": [
+      "bengaluru-rural-transport",
+      "bengaluru-rural-agricultural-markets-transport"
+    ]
+  },
+  {
+    "folder": "bengaluru-urban-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bengaluru-west-transport",
+    "candidates": []
+  },
+  {
+    "folder": "besant-nagar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bhalki-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bidar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bilgi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bommasandra-1st-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bommasandra-2nd-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bommasandra-3rd-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bommasandra-4th-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "bommasandra-jigani-link-road-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chengalpattu-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chennai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "cheyyur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chikkabidarakallu-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chikkodi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chitguppa-transport",
+    "candidates": []
+  },
+  {
+    "folder": "chromepet-transport",
+    "candidates": []
+  },
+  {
+    "folder": "coimbatore-transport",
+    "candidates": []
+  },
+  {
+    "folder": "commercial-transport",
+    "candidates": [
+      "commercial-street-transport"
+    ]
+  },
+  {
+    "folder": "doddakannelli-technology-business-hub-transport",
+    "candidates": []
+  },
+  {
+    "folder": "doddanekkundi-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "doddanekkundi-phase-1-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "doddanekkundi-phase-2-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "dommasandra-transport",
+    "candidates": []
+  },
+  {
+    "folder": "dyavasandra-1st-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "dyavasandra-2nd-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "dyavasandra-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "east-tambaram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "egmore-transport",
+    "candidates": []
+  },
+  {
+    "folder": "electronic-city-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "electronic-city-phase-3-transport",
+    "candidates": []
+  },
+  {
+    "folder": "electronic-city-transport",
+    "candidates": [
+      "electronic-city-phase-1-transport",
+      "electronic-city-phase-2-transport"
+    ]
+  },
+  {
+    "folder": "ennore-transport",
+    "candidates": []
+  },
+  {
+    "folder": "epip-1st-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "epip-2nd-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "export-oriented-industrial-zone-transport",
+    "candidates": []
+  },
+  {
+    "folder": "george-town-transport",
+    "candidates": []
+  },
+  {
+    "folder": "gokak-transport",
+    "candidates": []
+  },
+  {
+    "folder": "guduvanchery-transport",
+    "candidates": []
+  },
+  {
+    "folder": "guindy-transport",
+    "candidates": []
+  },
+  {
+    "folder": "guledgudda-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hallikheda-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hardware-park-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hoovina-hadagali-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hoskote-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hukkeri-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hulsur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "humnabad-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hunasamaranahalli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "hungund-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ilkal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "industrial-transport",
+    "candidates": [
+      "industrial-estate-transport",
+      "industrial-estate-eluru-transport",
+      "industrial-estate-kakinada-transport",
+      "industrial-estate-kurnool-transport",
+      "industrial-estate-nandyal-transport",
+      "industrial-estate-tirupati-transport",
+      "industrial-estate-vizianagaram-transport"
+    ]
+  },
+  {
+    "folder": "irugur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "irungattukottai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "iti-industrial-estate-mahadevapura-transport",
+    "candidates": []
+  },
+  {
+    "folder": "iyyappanthangal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "jamkhandi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "jayankondam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "jigani-1st-phase-transport",
+    "candidates": []
+  },
+  {
+    "folder": "jigani-2nd-phase-transport",
+    "candidates": []
+  },
+  {
+    "folder": "jolarpettai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kachanayakanahalli-sub-layout-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kadigenahalli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kadugodi-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kagwad-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kamakshipalya-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kamalnagar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kampli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kanchipuram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "karamadai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "karnataka-truck-transport",
+    "candidates": []
+  },
+  {
+    "folder": "karumathampatti-transport",
+    "candidates": []
+  },
+  {
+    "folder": "karunguzhi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kathivakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kattigenahalli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "keezhapalur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kelambakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kerala-truck-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kerur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "khanapur-transport",
+    "candidates": [
+      "khanapur-nirmal-transport",
+      "khanapur-warangal-transport"
+    ]
+  },
+  {
+    "folder": "kilpauk-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kittur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kodambakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kodungaiyur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kogilu-transport",
+    "candidates": []
+  },
+  {
+    "folder": "koyambedu-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kumbalgodu-1st-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kumbalgodu-2nd-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kumbalgodu-3rd-phase-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kumbalgodu-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "kurugodu-transport",
+    "candidates": []
+  },
+  {
+    "folder": "madanayakanahalli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "madhavaram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "madukkarai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "madurantakam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mahalingpur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "manali-transport",
+    "candidates": []
+  },
+  {
+    "folder": "manyata-tech-park-transport",
+    "candidates": []
+  },
+  {
+    "folder": "maragondahalli-transport",
+    "candidates": []
+  },
+  {
+    "folder": "maraimalai-nagar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "maruthi-industrial-estate-whitefield-transport",
+    "candidates": []
+  },
+  {
+    "folder": "medavakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mettupalayam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mogappair-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mount-road-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mudalagi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mudhol-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mudichur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "muttugadahalli-industrial-estate-transport",
+    "candidates": []
+  },
+  {
+    "folder": "mylapore-transport",
+    "candidates": []
+  },
+  {
+    "folder": "nagawara-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ngef-industrial-estate-transport",
+    "candidates": []
+  },
+  {
+    "folder": "nippani-transport",
+    "candidates": []
+  },
+  {
+    "folder": "nolambur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "nungambakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "padalam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "pallavaram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "pallikaranai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "pammal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "paranur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "parrys-transport",
+    "candidates": []
+  },
+  {
+    "folder": "peenya-1st-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "peenya-2nd-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "peenya-3rd-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "peenya-4th-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "perambur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "perungalathur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "perungudi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "pollachi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "porur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "puzhal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "rabkavi-banhatti-transport",
+    "candidates": []
+  },
+  {
+    "folder": "raibag-transport",
+    "candidates": []
+  },
+  {
+    "folder": "rajajinagar-industrial-estate-transport",
+    "candidates": []
+  },
+  {
+    "folder": "ramdurg-transport",
+    "candidates": []
+  },
+  {
+    "folder": "red-hills-transport",
+    "candidates": []
+  },
+  {
+    "folder": "royapettah-transport",
+    "candidates": []
+  },
+  {
+    "folder": "royapuram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sadarmangala-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "saidapet-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sandur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sarjapura-transport",
+    "candidates": []
+  },
+  {
+    "folder": "saundatti-transport",
+    "candidates": []
+  },
+  {
+    "folder": "selaiyur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sembakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sendurai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sholinganallur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "singaperumal-koil-transport",
+    "candidates": []
+  },
+  {
+    "folder": "siruguppa-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sirumugai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "sulur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "t-nagar-transport",
+    "candidates": []
+  },
+  {
+    "folder": "t-palur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tambaram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tekkalakote-transport",
+    "candidates": []
+  },
+  {
+    "folder": "telangana-truck-transport",
+    "candidates": []
+  },
+  {
+    "folder": "terdal-transport",
+    "candidates": []
+  },
+  {
+    "folder": "thirumanur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "thiruporur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "thiruvanmiyur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "thoraipakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tirukalukundram-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tirupattur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tiruvottiyur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "tondiarpet-transport",
+    "candidates": []
+  },
+  {
+    "folder": "triplicane-transport",
+    "candidates": []
+  },
+  {
+    "folder": "udayarpalayam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "urapakkam-transport",
+    "candidates": []
+  },
+  {
+    "folder": "vadapalani-transport",
+    "candidates": []
+  },
+  {
+    "folder": "valparai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "vandalur-transport",
+    "candidates": []
+  },
+  {
+    "folder": "vaniyambadi-test-transport",
+    "candidates": []
+  },
+  {
+    "folder": "varadarajanpettai-transport",
+    "candidates": []
+  },
+  {
+    "folder": "veerasandra-1st-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "veerasandra-2nd-stage-transport",
+    "candidates": []
+  },
+  {
+    "folder": "veerasandra-industrial-area-transport",
+    "candidates": []
+  },
+  {
+    "folder": "velachery-transport",
+    "candidates": []
+  },
+  {
+    "folder": "vyasarpadi-transport",
+    "candidates": []
+  },
+  {
+    "folder": "washermenpet-transport",
+    "candidates": []
+  },
+  {
+    "folder": "yaragatti-transport",
+    "candidates": []
+  },
+  {
+    "folder": "yarandahalli-industrial-layout-transport",
+    "candidates": []
+  },
+  {
+    "folder": "yelahanka-old-town-transport",
+    "candidates": []
+  },
+  {
+    "folder": "yeshwanthpur-transport",
+    "candidates": []
+  }
+]

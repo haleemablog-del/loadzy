@@ -1,0 +1,73 @@
+
+@import "tailwindcss";
+
+:root {
+  /* Loadzy brand colours */
+  --background: #f5f5eb;
+  --foreground: #101b16;
+
+  --loadzy-green: #386800;
+  --loadzy-green-dark: #254800;
+  --loadzy-lime: #b5ff00;
+  --loadzy-cream: #e8e8d8;
+  --loadzy-surface: #fdfdf6;
+  --loadzy-navy: #081020;
+  --loadzy-muted: #687366;
+  --loadzy-border: #dfe4d5;
+
+  /* Keep older colour variables available for existing pages */
+  --loadzy-navy-dark: #071b33;
+  --loadzy-teal: #386800;
+  --loadzy-cyan: #b5ff00;
+  --loadzy-yellow: #b5ff00;
+  --loadzy-black: #101b16;
+  --loadzy-silver: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--loadzy-lime);
+  color: var(--loadzy-navy);
+}
+
+:focus-visible {
+  outline: 3px solid var(--loadzy-lime);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+}

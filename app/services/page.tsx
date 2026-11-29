@@ -73,6 +73,13 @@ const services = [
     description:
       "Reliable transport options for business goods, cartons and regular shipments.",
   },
+  {
+  icon: "🛺",
+  title: "Ape Auto Transport",
+  description:
+    "Convenient transport for small goods and local delivery requirements.",
+  href: "/ape-auto",
+},
 ];
 
 export default function ServicesPage() {
@@ -157,6 +164,7 @@ export default function ServicesPage() {
     "Industrial Transport": "/industrial-transport",
     "Fruits & Vegetables": "/fruits-vegetables",
     "Commercial Goods": "/commercial-transport",
+    "Ape Auto Transport": "/ape-auto",
   }[service.title] ?? "/#book-form"
 }
   className="mt-6 inline-block font-black text-teal-600 transition group-hover:text-teal-700"
