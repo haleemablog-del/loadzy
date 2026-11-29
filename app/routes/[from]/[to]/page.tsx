@@ -314,9 +314,9 @@ export default async function RoutePage({ params }: Props) {
 
             <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
 
-              {popularRoutes.map((route) => (
-                <Link
-                  key={route}
+              {[...new Set(popularRoutes)].slice(0, 25).map((route) => (
+  <Link
+    key={route}
                   href={getRouteHref(fromName, route)}
                   className="flex items-center justify-between rounded-xl border border-slate-200 p-5 font-bold transition hover:border-teal-400 hover:text-teal-600"
                 >
