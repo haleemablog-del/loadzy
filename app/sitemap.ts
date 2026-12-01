@@ -3,6 +3,7 @@ import { loadzyRoutes } from "./lib/routes";
 import { loadzyLocations } from "./lib/locations";
 import { readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import locationData from "../data/locations.json";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.loadzyinfra.in";
@@ -366,7 +367,25 @@ const discoveredTransportPages = readdirSync(
     "/othakadai-transport",
   ];
   
-  
+      // Dynamic location pages from data/locations.json
+  type LocationData = {
+    name: string;
+    slug: string;
+    state?: string;
+    nearbyAreas?: string[];
+    routes?: string[];
+    returnRoutes?: string[];
+  };
+
+  const locations = locationData as LocationData[];
+
+  const dynamicLocationSitemap: MetadataRoute.Sitemap =
+    locations
+      .filter((location) => location.slug)
+      .map((location) => ({
+        url: `${baseUrl}/${location.slug}`,
+        lastModified: new Date(),
+      }));
   const staticSitemap: MetadataRoute.Sitemap = [
     ...new Set([
       ...staticPages,
@@ -379,6 +398,7 @@ const discoveredTransportPages = readdirSync(
       ...belagaviPages,
       ...bidarPages,
       ...ariyalurPages,
+      ...dynamicLocationSitemap,
     ]),
   ].map((page) => ({
     url: `${baseUrl}${page}`,

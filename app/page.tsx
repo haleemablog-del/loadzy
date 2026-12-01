@@ -795,95 +795,32 @@ Pickup Date: ${pickupDate}`;
 >
   <div className="mx-auto max-w-7xl">
 
-    <div className="text-center">
-      <div className="font-black tracking-[0.2em] text-[#08a99f]">
-        LOADZY ROUTES
-      </div>
+{/* STATES & UNION TERRITORIES */}
+<section className="bg-slate-50 px-6 py-16">
+  <div className="mx-auto max-w-7xl text-center">
 
-      <h2 className="mt-3 text-4xl font-black text-[#062B55] md:text-5xl">
-        Explore Truck Transport Routes
-      </h2>
-
-      <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-slate-600">
-        Find truck transport routes across Tamil Nadu, Karnataka,
-        Kerala, Andhra Pradesh and Telangana for full loads, part loads,
-        house shifting and commercial goods.
-      </p>
-    </div>
-
-<div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-  <a
-    href="/tamil-nadu"
-    className="flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-  >
-    <div className="text-4xl">📍</div>
-    <h3 className="mt-4 text-xl font-black text-[#062B55]">Tamil Nadu</h3>
-    <p className="mt-2 text-sm leading-6 text-slate-500">
-      Town, city, district &amp; major routes
+    <p className="font-black uppercase tracking-[0.18em] text-[#08A99F]">
+      PAN INDIA TRANSPORT
     </p>
-    <span className="mt-4 font-bold text-teal-600">
-      Explore Tamil Nadu →
-    </span>
-  </a>
 
-  <a
-    href="/karnataka"
-    className="flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-  >
-    <div className="text-4xl">🚚</div>
-    <h3 className="mt-4 text-xl font-black text-[#062B55]">Karnataka</h3>
-    <p className="mt-2 text-sm leading-6 text-slate-500">
-      Bangalore routes, truck booking and goods transport
-    </p>
-    <span className="mt-4 font-bold text-teal-600">
-      Karnataka Transport →
-    </span>
-  </a>
+    <h2 className="mt-3 text-3xl font-black text-[#062B55] md:text-4xl">
+      Truck Transport Across India
+    </h2>
 
-  <a
-    href="/kerala"
-    className="flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-  >
-    <div className="text-4xl">🚚</div>
-    <h3 className="mt-4 text-xl font-black text-[#062B55]">Kerala</h3>
-    <p className="mt-2 text-sm leading-6 text-slate-500">
-      Kerala routes, house shifting and freight transport
+    <p className="mx-auto mt-4 max-w-2xl text-slate-600">
+      Explore truck transport services, districts, cities and towns
+      across Indian states and Union Territories.
     </p>
-    <span className="mt-4 font-bold text-teal-600">
-      Kerala Transport →
-    </span>
-  </a>
 
-  <a
-    href="/andhra-pradesh"
-    className="flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-  >
-    <div className="text-4xl">📦</div>
-    <h3 className="mt-4 text-xl font-black text-[#062B55]">
-      Andhra Pradesh
-    </h3>
-    <p className="mt-2 text-sm leading-6 text-slate-500">
-      AP routes, commercial loads and truck transport
-    </p>
-    <span className="mt-4 font-bold text-teal-600">
-      Andhra Transport →
-    </span>
-  </a>
+    <Link
+      href="/states"
+      className="mt-8 inline-flex items-center rounded-xl bg-[#08A99F] px-8 py-4 text-lg font-black text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#078f87]"
+    >
+      🚚 Explore All States & UTs →
+    </Link>
 
-  <a
-    href="/telangana"
-    className="flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-  >
-    <div className="text-4xl">🚚</div>
-    <h3 className="mt-4 text-xl font-black text-[#062B55]">Telangana</h3>
-    <p className="mt-2 text-sm leading-6 text-slate-500">
-      Hyderabad routes, freight and business transport
-    </p>
-    <span className="mt-4 font-bold text-teal-600">
-      Telangana Transport →
-    </span>
-  </a>
-</div>
+  </div>
+</section>
 
 
     <div className="mt-10 text-center">

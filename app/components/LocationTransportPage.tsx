@@ -1,5 +1,6 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import type { ReactNode } from "react";
+import locations from "@/data/locations.json";
 
 const SITE_URL = "https://www.loadzyinfra.in";
 
@@ -112,8 +113,76 @@ function slugify(value: string) {
     .replace(/^-+|-+$/g, "");
 }
 
-function getLocationUrl(route: string) {
-  return `/${slugify(route)}-transport`;
+function getLocationUrl(route: string): string {
+  const normalizedRoute = slugify(route);
+
+  const matchedLocation = (locations as LocationData[]).find(
+    (location) =>
+      slugify(String(location.name ?? "")) === normalizedRoute
+  );
+
+  if (matchedLocation?.slug) {
+    return `/${matchedLocation.slug}`;
+  }
+
+  return `/${normalizedRoute}-transport`;
+}
+
+function getRouteUrl(
+  from?: string | null,
+  to?: string | null
+): string {
+  const normalize = (value?: string | null) =>
+    (value ?? "")
+      .trim()
+      .toLowerCase()
+      .replace(/&/g, "and")
+      .replace(/[^a-z0-9]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+
+  const fromName = normalize(from);
+  const toName = normalize(to);
+
+  if (!fromName || !toName) {
+    return "#";
+  }
+
+  const allLocations = locations as LocationData[];
+
+  const fromLocation = allLocations.find(
+    (location) => normalize(location.name) === fromName
+  );
+
+  const toLocation = allLocations.find(
+    (location) => normalize(location.name) === toName
+  );
+
+  /*
+   * Normal location -> normal location route
+   */
+  if (fromLocation?.slug && toLocation?.slug) {
+    return `/routes/${fromLocation.slug}/${toLocation.slug}`;
+  }
+
+  /*
+   * State-level page -> location route.
+   * Example:
+   * Goa -> Mumbai
+   * /routes/goa/mumbai-transport
+   */
+  if (!fromLocation?.slug && toLocation?.slug) {
+    return `/routes/${slugify(from ?? "")}/${toLocation.slug}`;
+  }
+
+  /*
+   * Location -> state-level destination
+   */
+  if (fromLocation?.slug && !toLocation?.slug) {
+    return `/routes/${fromLocation.slug}/${slugify(to ?? "")}`;
+  }
+
+  return "#";
 }
 
 function getArea(location: LocationData) {
@@ -122,33 +191,24 @@ function getArea(location: LocationData) {
     .join(", ");
 }
 
-function uniqueList(values: string[] | undefined, limit: number) {
+function uniqueList(
+  values: string[] | undefined,
+  limit: number
+) {
   if (!Array.isArray(values)) return [];
 
-  return [...new Set(
-    values
-      .filter((item) => typeof item === "string" && item.trim())
-      .map((item) => item.trim())
-  )].slice(0, limit);
+  return [
+    ...new Set(
+      values
+        .filter(
+          (item) =>
+            typeof item === "string" && item.trim()
+        )
+        .map((item) => item.trim())
+    ),
+  ].slice(0, limit);
 }
-  function getRouteUrl(from?: string | null, to?: string | null) {
-  const slugify = (value?: string | null) =>
-    (value ?? "")
-      .trim()
-      .toLowerCase()
-      .replace(/&/g, "and")
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "");
 
-  const fromSlug = slugify(from);
-  const toSlug = slugify(to);
-
-  if (!fromSlug || !toSlug) {
-    return "#";
-  }
-
-  return `/routes/${fromSlug}-transport/${toSlug}-transport`;
-}
 export default function LocationTransportPage({
   location,
   form,
@@ -767,3 +827,4 @@ href={getRouteUrl(route, name)}
     </main>
   );
 }
+

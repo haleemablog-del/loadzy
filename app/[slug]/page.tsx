@@ -32,8 +32,117 @@ type Props = {
 
 export const revalidate = 3600;
 
-function getLocation(slug: string) {
-  return locationMap.get(slug);
+function getLocation(slug: string): Location | undefined {
+  const normalizedSlug = slug.trim().toLowerCase();
+
+  const stateSlugMap: Record<string, string> = {
+    "arunachal-pradesh": "Arunachal Pradesh",
+    assam: "Assam",
+    bihar: "Bihar",
+    chandigarh: "Chandigarh",
+    chhattisgarh: "Chhattisgarh",
+    goa: "Goa",
+    gujarat: "Gujarat",
+    haryana: "Haryana",
+    "himachal-pradesh": "Himachal Pradesh",
+    jharkhand: "Jharkhand",
+    "madhya-pradesh": "Madhya Pradesh",
+    maharashtra: "Maharashtra",
+    manipur: "Manipur",
+    meghalaya: "Meghalaya",
+    mizoram: "Mizoram",
+    nagaland: "Nagaland",
+    odisha: "Odisha",
+    punjab: "Punjab",
+    rajasthan: "Rajasthan",
+    sikkim: "Sikkim",
+    tripura: "Tripura",
+    "uttar-pradesh": "Uttar Pradesh",
+    uttarakhand: "Uttarakhand",
+    "west-bengal": "West Bengal",
+    delhi: "Delhi",
+    ladakh: "Ladakh",
+    puducherry: "Puducherry",
+    "jammu-and-kashmir": "Jammu",
+    "dadra-and-nagar-haveli-and-daman-and-diu":
+      "Daman and Diu",
+  };
+
+  const stateName = stateSlugMap[normalizedSlug];
+
+  if (stateName) {
+    const excludedStates = [
+      "Karnataka",
+      "Kerala",
+      "Telangana",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+    ];
+
+    if (
+      excludedStates.some(
+        (state) =>
+          state.toLowerCase() === stateName.toLowerCase()
+      )
+    ) {
+      return undefined;
+    }
+
+    const stateLocations = locationData.filter(
+      (location) =>
+        String(location.state ?? "")
+          .trim()
+          .toLowerCase() === stateName.toLowerCase()
+    );
+
+    if (stateLocations.length === 0) {
+      return undefined;
+    }
+
+    const destinations = Array.from(
+      new Set(
+        stateLocations
+          .flatMap((location) => location.routes ?? [])
+          .map((value) => String(value).trim())
+          .filter(Boolean)
+      )
+    );
+
+    const returnRoutes = Array.from(
+      new Set(
+        stateLocations
+          .flatMap((location) => location.returnRoutes ?? [])
+          .map((value) => String(value).trim())
+          .filter(Boolean)
+      )
+    );
+
+    const nearbyAreas = Array.from(
+      new Set(
+        stateLocations
+          .map((location) => String(location.name ?? "").trim())
+          .filter(Boolean)
+      )
+    );
+
+    return {
+      name: stateName,
+      slug: normalizedSlug,
+      state: stateName,
+      routes: destinations,
+      returnRoutes,
+      nearbyAreas,
+    };
+  }
+
+  // Normal location page
+  const exactMatch = locationMap.get(normalizedSlug);
+
+  if (exactMatch) {
+    return exactMatch;
+  }
+
+  return undefined;
 }
 
 export async function generateMetadata({

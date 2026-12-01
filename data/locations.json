@@ -193724,7 +193724,7 @@
   },
   {
     "name": "Puducherry",
-    "slug": "puducherry-transport",
+    "slug": "puducherry",
     "state": "Puducherry",
     "routes": [
       "Chennai",
@@ -272338,7 +272338,7 @@
   },
   {
     "name": "Chandigarh",
-    "slug": "chandigarh-transport",
+    "slug": "chandigarh",
     "state": "Chandigarh",
     "district": "Chandigarh",
     "type": "town",
@@ -310875,7 +310875,7 @@
   },
   {
     "name": "Haryana",
-    "slug": "haryana-transport",
+    "slug": "haryana",
     "state": "Haryana",
     "district": "Haryana",
     "type": "town",
@@ -500871,7 +500871,7 @@
   },
   {
     "name": "Delhi",
-    "slug": "delhi-transport",
+    "slug": "delhi",
     "state": "Delhi",
     "nearbyAreas": [
       "Jangpura",
@@ -516557,5 +516557,287 @@
       "Nainital",
       "Chennai"
     ]
+  },
+  {
+    "name": "Anantnag",
+    "slug": "anantnag-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Anantnag"
+  },
+  {
+    "name": "Bandipora",
+    "slug": "bandipora-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Bandipora"
+  },
+  {
+    "name": "Baramulla",
+    "slug": "baramulla-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Baramulla"
+  },
+  {
+    "name": "Budgam",
+    "slug": "budgam-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Budgam"
+  },
+  {
+    "name": "Doda",
+    "slug": "doda-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Doda"
+  },
+  {
+    "name": "Ganderbal",
+    "slug": "ganderbal-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Ganderbal"
+  },
+  {
+    "name": "Kathua",
+    "slug": "kathua-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Kathua"
+  },
+  {
+    "name": "Kishtwar",
+    "slug": "kishtwar-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Kishtwar"
+  },
+  {
+    "name": "Kulgam",
+    "slug": "kulgam-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Kulgam"
+  },
+  {
+    "name": "Kupwara",
+    "slug": "kupwara-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Kupwara"
+  },
+  {
+    "name": "Poonch",
+    "slug": "poonch-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Poonch"
+  },
+  {
+    "name": "Pulwama",
+    "slug": "pulwama-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Pulwama"
+  },
+  {
+    "name": "Rajouri",
+    "slug": "rajouri-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Rajouri"
+  },
+  {
+    "name": "Ramban",
+    "slug": "ramban-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Ramban"
+  },
+  {
+    "name": "Reasi",
+    "slug": "reasi-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Reasi"
+  },
+  {
+    "name": "Samba",
+    "slug": "samba-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Samba"
+  },
+  {
+    "name": "Shopian",
+    "slug": "shopian-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Shopian"
+  },
+  {
+    "name": "Srinagar",
+    "slug": "srinagar-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Srinagar"
+  },
+  {
+    "name": "Udhampur",
+    "slug": "udhampur-transport",
+    "state": "Jammu and Kashmir",
+    "district": "Udhampur"
+  },
+  {
+    "name": "Arunachal Pradesh",
+    "slug": "arunachal-pradesh",
+    "state": "Arunachal Pradesh",
+    "type": "state"
+  },
+  {
+    "name": "Assam",
+    "slug": "assam",
+    "state": "Assam",
+    "type": "state"
+  },
+  {
+    "name": "Bihar",
+    "slug": "bihar",
+    "state": "Bihar",
+    "type": "state"
+  },
+  {
+    "name": "Chhattisgarh",
+    "slug": "chhattisgarh",
+    "state": "Chhattisgarh",
+    "type": "state"
+  },
+  {
+    "name": "Goa",
+    "slug": "goa",
+    "state": "Goa",
+    "type": "state"
+  },
+  {
+    "name": "Gujarat",
+    "slug": "gujarat",
+    "state": "Gujarat",
+    "type": "state"
+  },
+  {
+    "name": "Himachal Pradesh",
+    "slug": "himachal-pradesh",
+    "state": "Himachal Pradesh",
+    "type": "state"
+  },
+  {
+    "name": "Jharkhand",
+    "slug": "jharkhand",
+    "state": "Jharkhand",
+    "type": "state"
+  },
+  {
+    "name": "Madhya Pradesh",
+    "slug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "type": "state"
+  },
+  {
+    "name": "Maharashtra",
+    "slug": "maharashtra",
+    "state": "Maharashtra",
+    "type": "state"
+  },
+  {
+    "name": "Manipur",
+    "slug": "manipur",
+    "state": "Manipur",
+    "type": "state"
+  },
+  {
+    "name": "Meghalaya",
+    "slug": "meghalaya",
+    "state": "Meghalaya",
+    "type": "state"
+  },
+  {
+    "name": "Mizoram",
+    "slug": "mizoram",
+    "state": "Mizoram",
+    "type": "state"
+  },
+  {
+    "name": "Nagaland",
+    "slug": "nagaland",
+    "state": "Nagaland",
+    "type": "state"
+  },
+  {
+    "name": "Odisha",
+    "slug": "odisha",
+    "state": "Odisha",
+    "type": "state"
+  },
+  {
+    "name": "Punjab",
+    "slug": "punjab",
+    "state": "Punjab",
+    "type": "state"
+  },
+  {
+    "name": "Rajasthan",
+    "slug": "rajasthan",
+    "state": "Rajasthan",
+    "type": "state"
+  },
+  {
+    "name": "Sikkim",
+    "slug": "sikkim",
+    "state": "Sikkim",
+    "type": "state"
+  },
+  {
+    "name": "Tamil Nadu",
+    "slug": "tamil-nadu",
+    "state": "Tamil Nadu",
+    "type": "state"
+  },
+  {
+    "name": "Tripura",
+    "slug": "tripura",
+    "state": "Tripura",
+    "type": "state"
+  },
+  {
+    "name": "Uttar Pradesh",
+    "slug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "type": "state"
+  },
+  {
+    "name": "Uttarakhand",
+    "slug": "uttarakhand",
+    "state": "Uttarakhand",
+    "type": "state"
+  },
+  {
+    "name": "West Bengal",
+    "slug": "west-bengal",
+    "state": "West Bengal",
+    "type": "state"
+  },
+  {
+    "name": "Andaman and Nicobar Islands",
+    "slug": "andaman-and-nicobar-islands",
+    "state": "Andaman and Nicobar Islands",
+    "type": "state"
+  },
+  {
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "type": "state"
+  },
+  {
+    "name": "Jammu and Kashmir",
+    "slug": "jammu-and-kashmir",
+    "state": "Jammu and Kashmir",
+    "type": "state"
+  },
+  {
+    "name": "Ladakh",
+    "slug": "ladakh",
+    "state": "Ladakh",
+    "type": "state"
+  },
+  {
+    "name": "Lakshadweep",
+    "slug": "lakshadweep",
+    "state": "Lakshadweep",
+    "type": "state"
   }
 ]
