@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -15,29 +14,40 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LOADZY | Truck Booking & Transport Services in South India",
-  description:
-    "Book trucks for house shifting, packers & movers, commercial loads and freight transport across Tamil Nadu, Karnataka and South India.",
   metadataBase: new URL("https://www.loadzyinfra.in"),
+
+  title: {
+    default: "LOADZY | Truck Booking & Transport Services in India",
+    template: "%s | LOADZY",
+  },
+
+  description:
+    "Book trucks and transport services for goods transport, freight, part load, full load, house shifting and commercial transportation across India.",
+
   keywords: [
     "truck booking",
-    "truck booking South India",
-    "transport services",
-    "truck transport Tamil Nadu",
-    "truck booking Tamil Nadu",
-    "packers and movers",
-    "house shifting",
+    "truck booking online",
+    "truck transport",
+    "goods transport",
+    "goods transportation",
     "freight transport",
-    "load transport",
+    "transport service",
+    "part load transport",
+    "full load transport",
+    "house shifting",
+    "commercial transport",
+    "mini truck booking",
     "LOADZY",
   ],
+
   alternates: {
     canonical: "/",
   },
+
   openGraph: {
-    title: "LOADZY | Truck Booking & Transport Services in South India",
+    title: "LOADZY | Truck Booking & Transport Services in India",
     description:
-      "Book trucks for house shifting, packers & movers, commercial loads and freight transport across South India.",
+      "Book trucks and transport services for goods transport, freight, part load, full load, house shifting and commercial transportation across India.",
     url: "https://www.loadzyinfra.in",
     siteName: "LOADZY",
     locale: "en_IN",
@@ -47,16 +57,26 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "LOADZY - Truck Booking & Transport Services",
+        alt: "LOADZY - Truck Booking and Transport Services",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "LOADZY | Truck Booking & Transport Services in South India",
+    title: "LOADZY | Truck Booking & Transport Services in India",
     description:
-      "Book trucks for house shifting, packers & movers, commercial loads and freight transport across South India.",
+      "Book trucks and transport services for goods transport, freight, part load, full load, house shifting and commercial transportation across India.",
     images: ["/og-image.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
   },
 };
 

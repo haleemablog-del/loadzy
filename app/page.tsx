@@ -88,51 +88,165 @@ const services = [
   {
     icon: "🚚",
     title: "Full Truck Load (FTL)",
-    description: "Book a truck for your complete shipment and route.",
+    description: "Dedicated truck transport for complete and large shipments.",
     href: "/full-load",
   },
   {
     icon: "📦",
     title: "Part Load (LTL)",
-    description: "Transport smaller shipments, subject to route availability.",
+    description: "Cost-effective transport for smaller and shared shipments.",
     href: "/part-load",
   },
   {
     icon: "🏠",
     title: "Packers & Movers",
-    description: "Transport support for household shifting requirements.",
+    description: "House shifting, household goods and relocation transport.",
     href: "/packers-movers",
   },
   {
     icon: "🛋️",
-    title: "Household Shifting",
-    description: "Truck options for furniture and household goods.",
+    title: "Household Goods Transport",
+    description: "Furniture, appliances and household goods transportation.",
     href: "/house-shifting",
   },
   {
     icon: "🏭",
     title: "Commercial Transport",
-    description: "Transport options for business and commercial goods.",
+    description: "Goods transportation for traders, businesses and companies.",
     href: "/commercial-transport",
   },
   {
     icon: "🏗️",
     title: "Industrial Transport",
-    description: "Transport support for industrial goods and equipment.",
+    description: "Transport for factories, machinery, equipment and industrial goods.",
     href: "/industrial-transport",
   },
- {
-  icon: "🥬",
-  title: "Fruits & Vegetables",
-  description: "Truck options for agricultural and perishable goods.",
-  href: "/fruits-vegetables",
-},
-{
-  icon: "🛺",
-  title: "Ape Auto",
-  description: "Convenient transport for small goods and local deliveries.",
-  href: "/ape-auto",
-},
+  {
+    icon: "🥬",
+    title: "Fruits & Vegetables Transport",
+    description: "Truck transport for fruits, vegetables and agricultural produce.",
+    href: "/fruits-vegetables",
+  },
+  {
+    icon: "🌾",
+    title: "Agricultural Goods Transport",
+    description: "Transport for grains, seeds, fertilizers and farm products.",
+    href: "/services/agricultural-transport",
+  },
+  {
+    icon: "🏗️",
+    title: "Construction Material Transport",
+    description: "Transport cement, steel, tiles and other construction materials.",
+    href: "/services/construction-material-transport",
+  },
+  {
+    icon: "⚙️",
+    title: "Machinery & Equipment Transport",
+    description: "Heavy and commercial transport for machinery and equipment.",
+    href: "/services/machinery-transport",
+  },
+  {
+    icon: "🏢",
+    title: "Plant to Plant Transport",
+    description: "Move goods and materials between manufacturing facilities.",
+    href: "/services/plant-to-plant-transport",
+  },
+  {
+    icon: "🏬",
+    title: "Warehouse Transport",
+    description: "Warehouse-to-warehouse and warehouse distribution transport.",
+    href: "/services/warehouse-transport",
+  },
+  {
+    icon: "🏪",
+    title: "Market & Wholesale Goods Transport",
+    description: "Transport for wholesalers, markets, traders and distributors.",
+    href: "/services/market-goods-transport",
+  },
+  {
+    icon: "🛒",
+    title: "FMCG & Consumer Goods Transport",
+    description: "Reliable transportation for FMCG, retail and consumer products.",
+    href: "/services/fmcg-transport",
+  },
+  {
+    icon: "📦",
+    title: "E-Commerce Goods Transport",
+    description: "Transport for e-commerce orders, warehouses and distribution.",
+    href: "/services/ecommerce-transport",
+  },
+  {
+    icon: "🔄",
+    title: "Reverse Logistics",
+    description: "Return goods, reverse movement and recovery logistics.",
+    href: "/services/reverse-logistics",
+  },
+  {
+    icon: "↩️",
+    title: "Return Load Transport",
+    description: "Find and manage return-load transportation opportunities.",
+    href: "/services/return-load-transport",
+  },
+  {
+    icon: "🛣️",
+    title: "Intercity Transport",
+    description: "Goods transportation between cities across India.",
+    href: "/services/intercity-transport",
+  },
+  {
+    icon: "🇮🇳",
+    title: "Interstate Goods Transport",
+    description: "Transport goods between states with pan-India coverage.",
+    href: "/services/interstate-transport",
+  },
+  {
+    icon: "🌐",
+    title: "Pan India Transport",
+    description: "Truck and goods transportation services across India.",
+    href: "/services/pan-india-transport",
+  },
+  {
+    icon: "🚛",
+    title: "Mini Truck & Tata Ace",
+    description: "Small truck, Tata Ace and pickup transport for local loads.",
+    href: "/services/mini-truck-transport",
+  },
+  {
+    icon: "🛺",
+    title: "Ape Auto Transport",
+    description: "Small goods vehicle transport for local deliveries.",
+    href: "/ape-auto",
+  },
+  {
+    icon: "🚲",
+    title: "Bike & Small Parcel Delivery",
+    description: "Local parcel and small goods delivery services.",
+    href: "/services/local-parcel-delivery",
+  },
+  {
+    icon: "🎪",
+    title: "Exhibition Goods Transport",
+    description: "Transport exhibition materials, displays and event goods.",
+    href: "/services/exhibition-transport",
+  },
+  {
+    icon: "🎪",
+    title: "Event Logistics",
+    description: "Transportation support for events, exhibitions and functions.",
+    href: "/services/event-logistics",
+  },
+  {
+    icon: "🏭",
+    title: "Plant Relocation Transport",
+    description: "Transport support for factory and plant relocation.",
+    href: "/services/plant-relocation-transport",
+  },
+  {
+    icon: "🚚",
+    title: "Empty Return Load",
+    description: "Transport solutions for empty-return and backhaul movements.",
+    href: "/services/empty-return-load",
+  },
 ];
 
 type Review = {
@@ -291,26 +405,25 @@ Pickup Date: ${pickupDate}`;
   }
 
   return (
-    <main className="min-h-screen bg-[#F5F2E8] text-[#081020]">
+  <main className="min-h-screen w-full overflow-x-hidden bg-[#F5F2E8] text-[#081020]">
 
 
 
 {/* Navigation */}
 <nav className="sticky top-0 z-50 border-b border-white/10 bg-[#081020] text-white shadow-lg">
-  <div className="mx-auto flex w-full max-w-none items-center justify-between gap-8 px-8 py-5 lg:px-14">
-
+<div className="mx-auto flex w-full max-w-none items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-6 sm:py-4 lg:gap-8 lg:px-14 lg:py-5">
     {/* LOADZY Brand */}
     <Link href="/" className="flex shrink-0 items-center gap-5">
       <img
         src="/loadzy-icon.png"
         alt="LOADZY truck logo"
-        className="h-24 w-auto object-contain"
+className="h-10 w-auto object-contain sm:h-12 md:h-20"
       />
       <div className="leading-tight">
-        <div className="whitespace-nowrap text-5xl font-black tracking-tight text-white">
+        <div className="whitespace-nowrap text-2xl font-black tracking-tight text-white sm:text-3xl md:text-5xl">
           Load<span className="text-[#b5ff00]">zy</span>
         </div>
-        <p className="mt-1 whitespace-nowrap text-sm font-bold text-[#EEEBDD]">
+        <p className="mt-1 whitespace-nowrap text-[9px] font-bold text-[#EEEBDD] sm:text-xs md:text-sm">
           Logistics Made Simple
         </p>
       </div>
@@ -338,93 +451,164 @@ Pickup Date: ${pickupDate}`;
     {/* Call Button and Mobile Menu */}
     <div className="flex shrink-0 items-center gap-3">
 
-<a
-  href="tel:+919019499448"
-
-className="inline-flex items-center justify-center whitespace-nowrap rounded-xl bg-[#b5ff00] px-7 py-4 text-base font-black !text-[#081020] shadow-md transition hover:bg-white"
-
->
-  Call LOADZY
-</a>
 
 
-      <details className="relative xl:hidden">
-        <summary className="cursor-pointer list-none rounded-xl border border-white/30 px-4 py-3 font-bold">
-          ☰ Menu
-        </summary>
-        <div className="absolute right-0 top-full mt-3 max-h-[75vh] w-64 overflow-y-auto rounded-2xl bg-[#FFFCF5] p-3 text-[#081020] shadow-xl">
-          <div className="flex flex-col gap-1 text-sm font-bold">
-            <Link href="/" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Home</Link>
-            <Link href="/services" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Services</Link>
-            <a href="#trucks" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Truck Types</a>
-            <Link href="/routes" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Routes</Link>
-            <Link href="/truck-rates" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Pricing</Link>
-            <Link href="/about" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">About Us</Link>
-            <a href="#faq" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">FAQ</a>
-            <Link href="/reviews" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Reviews</Link>
-            <Link href="/mobile-app" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Mobile App</Link>
-            <Link href="/track-shipment" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Track Shipment</Link>
-            <Link href="/contact" className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]">Contact</Link>
-          </div>
-        </div>
-      </details>
+<details className="relative xl:hidden">
+  <summary className="cursor-pointer list-none rounded-xl border border-white/30 px-4 py-3 font-bold">
+    ☰ Menu
+  </summary>
+
+  <div className="absolute right-4 top-full mt-3 w-[calc(100vw-2rem)] max-w-64 max-h-[75vh] overflow-y-auto rounded-2xl bg-[#FFFCF5] p-3 text-[#081020] shadow-xl">
+
+    {/* Call LOADZY */}
+    <a
+      href="tel:+919019499448"
+      className="mb-2 flex w-full items-center justify-center rounded-xl bg-[#b5ff00] px-4 py-3 text-sm font-black !text-[#081020] shadow-md transition hover:bg-white"
+    >
+      Call LOADZY
+    </a>
+
+    {/* Mobile Menu Links */}
+    <div className="flex flex-col gap-1 text-sm font-bold">
+      <Link
+        href="/"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Home
+      </Link>
+
+      <Link
+        href="/services"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Services
+      </Link>
+
+      <a
+        href="#trucks"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Truck Types
+      </a>
+
+      <Link
+        href="/routes"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Routes
+      </Link>
+
+      <Link
+        href="/truck-rates"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Pricing
+      </Link>
+
+      <Link
+        href="/about"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        About Us
+      </Link>
+
+      <a
+        href="#faq"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        FAQ
+      </a>
+
+      <Link
+        href="/reviews"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Reviews
+      </Link>
+
+      <Link
+        href="/mobile-app"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Mobile App
+      </Link>
+
+      <Link
+        href="/track-shipment"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Track Shipment
+      </Link>
+
+      <Link
+        href="/contact"
+        className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
+      >
+        Contact
+      </Link>
+    </div>
+  </div>
+</details>
     </div>
   </div>
 </nav>
+{/* Hero */}
+<section
+  className="loadzy-hero relative flex min-h-[560px] items-center overflow-hidden bg-[#081020] text-white sm:min-h-[640px]"
+>
+  {/* Exact LOADZY branded image */}
+  <img
+    src="/loadzy-hero-branded.png"
+    alt="LOADZY truck logistics"
+    className="absolute inset-0 h-full w-full object-cover object-center"
+  />
 
-      {/* Hero */}
-      <section
-        className="relative flex min-h-[560px] items-center bg-[#081020] bg-cover bg-center text-white sm:min-h-[640px]"
-        style={{
-  backgroundImage:
-    "linear-gradient(90deg, rgba(5,15,28,0.55) 0%, rgba(5,15,28,0.18) 30%, rgba(5,15,28,0) 55%), url('/loadzy-hero-branded.png')",
-}}
-      >
-        <div className="w-full px-6 py-20 sm:px-10 lg:px-16 lg:py-28">
-          <div className="max-w-2xl ml-0">
-            <span className="inline-flex rounded-full border border-[#b5ff00]/50 bg-[#081020]/40 px-4 py-2 text-xs font-black uppercase tracking-widest text-[#b5ff00]">
-              Logistics made simple
-            </span>
+  {/* Dark overlay */}
+  <div className="absolute inset-0 bg-[#081020]/25" />
 
-            <h1 className="mt-6 text-4xl font-black leading-tight sm:text-6xl lg:text-6xl">
-              Book Trucks, Move Goods
-              <span className="block text-[#b5ff00]">
-                Anywhere in India
-              </span>
-            </h1>
+  {/* Hero content */}
+  <div className="relative z-10 w-full px-5 py-20 sm:px-10 lg:px-16 lg:py-28">
+    <div className="ml-0 max-w-2xl">
+      <span className="inline-flex rounded-full border border-[#b5ff00]/50 bg-[#081020]/40 px-4 py-2 text-xs font-black uppercase tracking-widest text-[#b5ff00]">
+        Logistics made simple
+      </span>
 
-            <p className="mt-5 max-w-xl text-base leading-7 text-white sm:text-lg">
-              A smarter way to book transport, explore truck options and
-              connect with reliable transport services across India.
-            </p>
+      <h1 className="mt-6 text-4xl font-black leading-tight sm:text-6xl lg:text-6xl">
+        Book Trucks & Transport Goods
+        <span className="block text-[#b5ff00]">
+          Anywhere in India
+        </span>
+      </h1>
 
-            <div className="mt-7 flex flex-wrap gap-5 text-sm font-bold text-white">
-              <span>🛡️ No Broker</span>
-              <span>✓ Simple Booking</span>
-              <span>🚚 Multiple Truck Options</span>
-            </div>
+      <p className="mt-5 max-w-xl text-base leading-7 text-white sm:text-lg">
+Book trucks online for goods transport, freight, part load, full
+load, commercial transport and house shifting across India.
+      </p>
 
-            <div className="mt-9 flex flex-wrap gap-3">
-              <a
-                href="#book"
-                className="rounded-xl bg-[#b5ff00] px-7 py-4 font-black text-[#081020] shadow-lg transition hover:bg-white"
-              >
-                Book a Truck →
-              </a>
+      <div className="mt-7 flex flex-wrap gap-5 text-sm font-bold text-white">
+        <span>🛡️ No Broker</span>
+        <span>✓ Simple Booking</span>
+        <span>🚚 Multiple Truck Options</span>
+      </div>
 
-              <Link
-                href="/truck-owner#load-search"
-                className="rounded-xl border border-white/60 bg-[#081020]/30 px-7 py-4 font-black text-white transition hover:bg-white/10"
-              >
-                Book a Load
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div className="mt-9 flex flex-wrap gap-3">
+        <a
+          href="#book"
+          className="rounded-xl bg-[#b5ff00] px-7 py-4 font-black text-[#081020] shadow-lg transition hover:bg-white"
+        >
+          Book a Truck →
+        </a>
 
-
-
+        <Link
+          href="/truck-owner#load-search"
+          className="rounded-xl border border-white/60 bg-[#081020]/30 px-7 py-4 font-black text-white transition hover:bg-white/10"
+        >
+          Book a Load
+        </Link>
+      </div>
+    </div>
+  </div>
+</section>
 
 {/* Booking Form */}
 <section
@@ -839,9 +1023,9 @@ className="inline-flex items-center justify-center whitespace-nowrap rounded-xl 
 <div className="mx-auto w-full max-w-none px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
             <div>
-              <h2 className="text-3xl font-black text-[#081020] sm:text-4xl">
-                Our Services
-              </h2>
+             <h2 className="text-3xl font-black text-[#081020] sm:text-4xl">
+  Truck Transport & Logistics Services
+</h2>
               <div className="mt-2 h-1.5 w-16 rounded-full bg-[#b5ff00]" />
             </div>
             <p className="text-sm text-[#687366]">
@@ -851,7 +1035,7 @@ className="inline-flex items-center justify-center whitespace-nowrap rounded-xl 
 
           <div className="grid w-full grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-8">
 
-{services.map((service) => (
+{services.slice(0, 8).map((service) => (
   <Link
     key={service.title}
     href={service.href}
@@ -869,13 +1053,13 @@ className="inline-flex items-center justify-center whitespace-nowrap rounded-xl 
           </div>
 
           <div className="mt-7 text-center">
-            <Link
-              href="/services"
-              className="inline-flex rounded-full border border-[#386800] px-8 py-3 text-sm font-bold text-[#254800] transition hover:bg-[#386800] hover:text-white"
-            >
-              View All Services →
-            </Link>
-          </div>
+  <Link
+    href="/services"
+    className="inline-flex rounded-full border border-[#386800] px-8 py-3 text-sm font-bold text-[#254800] ..."
+  >
+    Show All Services →
+  </Link>
+</div>
         </div>
       </section>
 
@@ -910,8 +1094,8 @@ className="inline-flex items-center justify-center whitespace-nowrap rounded-xl 
               POPULAR ROUTES
             </p>
             <h3 className="mt-3 text-2xl font-black">
-              Major Truck Routes Across India
-            </h3>
+  Major Truck Transport Routes Across India
+</h3>
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
