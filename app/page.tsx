@@ -442,7 +442,7 @@ className="h-10 w-auto object-contain sm:h-12 md:h-20"
 <Link href="/reviews" className="whitespace-nowrap hover:text-[#B5FF00]">
   Reviews
 </Link>
-<Link href="/mobile-app" className="whitespace-nowrap hover:text-[#B5FF00]">
+<Link href="https://play.google.com/store/apps/details?id=com.loadzy.app" target="_blank" rel="noopener noreferrer">
   Mobile App
 </Link>
 
@@ -527,7 +527,7 @@ className="h-10 w-auto object-contain sm:h-12 md:h-20"
       </Link>
 
       <Link
-        href="/mobile-app"
+       href="https://play.google.com/store/apps/details?id=com.loadzy.app"
         className="rounded-lg px-4 py-3 hover:bg-[#EEEBDD]"
       >
         Mobile App
@@ -1731,7 +1731,7 @@ load, commercial transport and house shifting across India.
         <Link href="/truck-rates" className="transition hover:translate-x-1 hover:text-[#B5FF00]">Truck Rates</Link>
         <Link href="/truck-owner" className="transition hover:translate-x-1 hover:text-[#B5FF00]">Find Loads</Link>
         <Link href="/track-shipment" className="transition hover:translate-x-1 hover:text-[#B5FF00]">Track Shipment</Link>
-        <Link href="/mobile-app" className="transition hover:translate-x-1 hover:text-[#B5FF00]">Mobile App</Link>
+        href="https://play.google.com/store/apps/details?id=com.loadzy.app"
       </div>
     </div>
 

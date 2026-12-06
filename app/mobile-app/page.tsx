@@ -68,14 +68,18 @@ export default function MobileAppPage() {
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="#customer-app"
+                href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+target="_blank"
+rel="noopener noreferrer"
                 className="rounded-xl bg-[#FFD21C] px-7 py-4 font-black text-blue-950 shadow-lg transition hover:bg-[#FFE66D]"
               >
                 Customer App →
               </a>
 
               <a
-                href="#driver-app"
+                href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+target="_blank"
+rel="noopener noreferrer"
                 className="rounded-xl border border-blue-300 bg-blue-900 px-7 py-4 font-bold text-white transition hover:bg-blue-800"
               >
                 Driver App →
@@ -171,10 +175,15 @@ export default function MobileAppPage() {
             </p>
 
             <div className="mt-7 flex flex-wrap justify-center gap-4">
-              <div className="rounded-xl border border-slate-300 bg-white px-7 py-3 font-bold text-slate-500">
-                ▶ Android App
-              </div>
-
+              <a
+  href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-xl border border-slate-300 bg-white px-7 py-3 font-bold text-slate-500 transition hover:border-[#08c9bd] hover:text-blue-950"
+>
+  ▶ Android App
+</a>
+             
               <div className="rounded-xl border border-slate-300 bg-white px-7 py-3 font-bold text-slate-500">
                  iOS App
               </div>
