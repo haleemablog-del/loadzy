@@ -29,7 +29,6 @@ export const metadata: Metadata = {
     type: "website",
   },
 };
-
 const services = [
   {
     icon: "🚚",
@@ -72,6 +71,126 @@ const services = [
     title: "Commercial Goods",
     description:
       "Reliable transport options for business goods, cartons and regular shipments.",
+  },
+  {
+    icon: "🌾",
+    title: "Agricultural Goods Transport",
+    description:
+      "Transport for grains, seeds, fertilizers and agricultural products.",
+  },
+  {
+    icon: "🏗️",
+    title: "Construction Material Transport",
+    description:
+      "Transport cement, steel, tiles and other construction materials.",
+  },
+  {
+    icon: "⚙️",
+    title: "Machinery & Equipment Transport",
+    description:
+      "Heavy and commercial transport for machinery and equipment.",
+  },
+  {
+    icon: "🏢",
+    title: "Plant to Plant Transport",
+    description:
+      "Move goods and materials between manufacturing facilities.",
+  },
+  {
+    icon: "🏬",
+    title: "Warehouse Transport",
+    description:
+      "Warehouse-to-warehouse and warehouse distribution transport.",
+  },
+  {
+    icon: "🏪",
+    title: "Market & Wholesale Goods Transport",
+    description:
+      "Transport for wholesalers, markets, traders and distributors.",
+  },
+  {
+    icon: "🛒",
+    title: "FMCG & Consumer Goods Transport",
+    description:
+      "Reliable transportation for FMCG, retail and consumer products.",
+  },
+  {
+    icon: "📦",
+    title: "E-Commerce Goods Transport",
+    description:
+      "Transport for e-commerce orders, warehouses and distribution.",
+  },
+  {
+    icon: "🔄",
+    title: "Reverse Logistics",
+    description:
+      "Return goods, reverse movement and recovery logistics.",
+  },
+  {
+    icon: "↩️",
+    title: "Return Load Transport",
+    description:
+      "Find and manage return-load transportation opportunities.",
+  },
+  {
+    icon: "🛣️",
+    title: "Intercity Transport",
+    description:
+      "Goods transportation between cities across India.",
+  },
+  {
+    icon: "🇮🇳",
+    title: "Interstate Goods Transport",
+    description:
+      "Transport goods between states with pan-India coverage.",
+  },
+  {
+    icon: "🌐",
+    title: "Pan India Transport",
+    description:
+      "Truck and goods transportation services across India.",
+  },
+  {
+    icon: "🚛",
+    title: "Mini Truck & Tata Ace",
+    description:
+      "Small truck, Tata Ace and pickup transport for local loads.",
+  },
+  {
+    icon: "🛺",
+    title: "Ape Auto Transport",
+    description:
+      "Small goods vehicle transport for local deliveries.",
+  },
+  {
+    icon: "🚲",
+    title: "Bike & Small Parcel Delivery",
+    description:
+      "Local parcel and small goods delivery services.",
+  },
+  {
+    icon: "🎪",
+    title: "Exhibition Goods Transport",
+    description:
+      "Transport exhibition materials, displays and event goods.",
+  },
+  {
+    icon: "🎪",
+    title: "Event Logistics",
+    description:
+      "Transportation support for events, exhibitions and functions.",
+  },
+  {
+    icon: "🏭",
+    title: "Plant Relocation Transport",
+    description:
+      "Transport support for factory and plant relocation.",
+  },
+  {
+    icon: "🚚",
+    title: "Empty Return Load",
+    description:
+      "Transport solutions for empty-return and backhaul movements.",
   },
 ];
 
@@ -145,31 +264,45 @@ export default function ServicesPage() {
                 <p className="mt-3 leading-7 text-slate-600">
                   {service.description}
                 </p>
-
-                
- <Link
+<Link
   href={
-  {
-    "Full Load Transport": "/full-load",
-    "Part Load Transport": "/part-load",
-    "Household Shifting": "/house-shifting",
-    "Packers & Movers": "/packers-movers",
-    "Industrial Transport": "/industrial-transport",
-    "Fruits & Vegetables": "/fruits-vegetables",
-    "Commercial Goods": "/commercial-transport",
-  }[service.title] ?? "/#book-form"
-}
+    {
+      // KEEP THESE 8 EXACTLY AS THEY ARE
+      "Full Truck Load (FTL)": "/full-load",
+      "Part Load (LTL)": "/part-load",
+      "Packers & Movers": "/packers-movers",
+      "Household Shifting": "/house-shifting",
+      "Commercial Transport": "/commercial-transport",
+      "Industrial Transport": "/industrial-transport",
+      "Fruits & Vegetables": "/fruits-vegetables",
+      "Ape Auto": "/ape-auto",
+
+      // NEW SERVICE CARDS → /services/...
+      "Agricultural Goods Transport": "/services/agricultural-transport",
+      "Construction Material Transport": "/services/construction-material-transport",
+      "Machinery & Equipment Transport": "/services/machinery-transport",
+      "Plant to Plant Transport": "/services/plant-to-plant-transport",
+      "Warehouse Transport": "/services/warehouse-transport",
+      "Market & Wholesale Goods Transport": "/services/market-goods-transport",
+      "FMCG & Consumer Goods Transport": "/services/fmcg-transport",
+      "E-Commerce Goods Transport": "/services/ecommerce-transport",
+      "Reverse Logistics": "/services/reverse-logistics",
+      "Return Load Transport": "/services/return-load-transport",
+      "Intercity Transport": "/services/intercity-transport",
+      "Interstate Goods Transport": "/services/interstate-transport",
+      "Pan India Transport": "/services/pan-india-transport",
+      "Mini Truck & Tata Ace": "/services/mini-truck-transport",
+      "Ape Auto Transport": "/services/ape-auto",
+      "Bike & Small Parcel Delivery": "/services/local-parcel-delivery",
+      "Exhibition Goods Transport": "/services/exhibition-transport",
+      "Event Logistics": "/services/event-logistics",
+      "Plant Relocation Transport": "/services/plant-relocation-transport",
+      "Empty Return Load": "/services/empty-return-load",
+    }[service.title] ?? "/#book-form"
+  }
   className="mt-6 inline-block font-black text-teal-600 transition group-hover:text-teal-700"
 >
-  {service.title === "Full Load Transport" ||
-  service.title === "Part Load Transport" ||
-  service.title === "Household Shifting" ||
-  service.title === "Packers & Movers" ||
-  service.title === "Industrial Transport" ||
-  service.title === "Fruits & Vegetables" ||
-  service.title === "Commercial Goods"
-    ? "View Service →"
-    : "Get a Quote →"}
+  View Service →
 </Link>
               </div>
             ))}

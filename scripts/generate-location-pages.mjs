@@ -3,12 +3,23 @@ import path from "node:path";
 
 const dataPath = path.resolve("data/locations.json");
 const appDir = path.resolve("app");
-const masterDir = path.join(appDir, "pammal-transport");
+const masterDir = path.join("backup-pages", "pammal-transport");
 const masterPagePath = path.join(masterDir, "page.tsx");
 const masterFormPath = path.join(masterDir, "TransportEnquiryForm.tsx");
 const backupRoot = path.resolve("backups", "location-pages");
 const updateExisting = process.argv.includes("--update-existing");
 const dryRun = process.argv.includes("--dry-run");
+const limitArg = process.argv.find((arg) => arg.startsWith("--limit="));
+const generationLimit = limitArg
+  ? Number.parseInt(limitArg.split("=")[1], 10)
+  : Infinity;
+
+if (
+  generationLimit !== Infinity &&
+  (!Number.isInteger(generationLimit) || generationLimit < 1)
+) {
+  throw new Error("Invalid --limit value. Use --limit=10 or another positive number.");
+}
 const targetBengaluruRural = process.argv.includes(
   "--target-bengaluru-rural"
 );
@@ -556,8 +567,6 @@ function makeRouteCards(routes, getLabel, getHref) {
       </p>`;
   }
 
-  const originSlug = toTransportSlug(getBaseSlug(location));
-
   return routes
     .map((route) => {
       const routeText = String(route).trim();
@@ -866,6 +875,7 @@ let skipped = 0;
 let invalid = 0;
 
 const seenSlugs = new Set();
+let selectedForGeneration = 0;
 
 for (const location of locations) {
   const slug = getSlug(location);
@@ -975,6 +985,11 @@ if (
     skipped++;
     continue;
   }
+  if (selectedForGeneration >= generationLimit) {
+  continue;
+}
+
+selectedForGeneration++;
 
   let newPage;
   let newForm;

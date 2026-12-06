@@ -2,28 +2,29 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Full Load Truck Transport Services | LOADZY",
+  title:
+    "Full Load Transport Services in South India | LOADZY",
   description:
-    "Book dedicated trucks for full load transport across South India. LOADZY helps move household goods, commercial shipments, industrial materials and business loads.",
+    "Book full load trucks for commercial goods, industrial materials and household shipments. Find dedicated truck transport across South India with LOADZY.",
   keywords: [
-    "full load transport",
+    "full load transport services",
+    "full truck load transport",
     "full load truck booking",
-    "full truck load",
-    "FTL transport",
-    "full load transport South India",
-    "truck booking South India",
+    "FTL transport services",
+    "dedicated truck booking",
     "commercial goods transport",
-    "industrial transport",
-    "house shifting truck",
+    "industrial goods transport",
+    "household goods transportation",
+    "full truck transport South India",
     "LOADZY",
   ],
   alternates: {
     canonical: "https://www.loadzyinfra.in/full-load",
   },
   openGraph: {
-    title: "Full Load Truck Transport Services | LOADZY",
+    title: "Full Load Transport Services in South India | LOADZY",
     description:
-      "Book dedicated trucks for full load transport across South India with LOADZY.",
+      "Book dedicated trucks for full load commercial, industrial and household goods transportation across South India.",
     url: "https://www.loadzyinfra.in/full-load",
     siteName: "LOADZY",
     type: "website",

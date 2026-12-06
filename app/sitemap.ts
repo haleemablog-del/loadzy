@@ -386,24 +386,25 @@ const discoveredTransportPages = readdirSync(
         url: `${baseUrl}/${location.slug}`,
         lastModified: new Date(),
       }));
-  const staticSitemap: MetadataRoute.Sitemap = [
-    ...new Set([
+ 
+  // Keep static page paths separate from location sitemap objects
+  const staticSitemap: MetadataRoute.Sitemap = Array.from(
+    new Set([
       ...staticPages,
       ...discoveredTransportPages,
       ...additionalTransportPages,
-          ...discoveredTransportPages,
       ...bagalkotePages,
       ...completedTransportPages,
       ...ballariPages,
       ...belagaviPages,
       ...bidarPages,
       ...ariyalurPages,
-      ...dynamicLocationSitemap,
-    ]),
-  ].map((page) => ({
+    ])
+  ).map((page) => ({
     url: `${baseUrl}${page}`,
     lastModified: new Date(),
   }));
+
 
 
    
@@ -461,15 +462,18 @@ const tamilNaduLocationSitemap: MetadataRoute.Sitemap =
       lastModified: new Date(),
     }));
 
+  
   // Remove duplicate URLs while preserving every sitemap section
   return Array.from(
     new Map(
       [
         ...staticSitemap,
+        ...dynamicLocationSitemap,
         ...routeSitemap,
         ...tamilNaduDistrictSitemap,
         ...tamilNaduLocationSitemap,
       ].map((entry) => [entry.url, entry])
     ).values()
   );
+
 }
