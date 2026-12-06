@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -1499,24 +1499,32 @@ load, commercial transport and house shifting across India.
         </p>
 
         <div className="mt-7 flex flex-wrap justify-center gap-3 lg:justify-start">
-          <Link
-            href="/mobile-app#customer-app"
-            className="rounded-xl bg-[#B5FF00] px-5 py-3 font-black text-[#081020] transition hover:bg-white"
-          >
-            Customer App →
-          </Link>
-          <Link
-            href="/mobile-app#driver-app"
-            className="rounded-xl border border-white/40 px-5 py-3 font-black text-white transition hover:bg-white/10"
-          >
-            Driver App →
-          </Link>
-          <Link
-            href="/mobile-app"
-            className="rounded-xl bg-[#245900] px-5 py-3 font-black text-white transition hover:bg-[#B5FF00] hover:text-[#081020]"
-          >
-            Explore Mobile App →
-          </Link>
+          
+<Link
+  href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-xl bg-[#B5FF00] px-5 py-3 font-black text-[#081020] transition hover:bg-white"
+>
+  Customer App →
+</Link>
+<Link
+  href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-xl border border-white/40 px-5 py-3 font-black text-white transition hover:bg-white/10"
+>
+  Driver App →
+</Link>
+<Link
+  href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-xl bg-[#245900] px-5 py-3 font-black text-white transition hover:bg-[#B5FF00] hover:text-[#081020]"
+>
+  Explore Mobile App →
+</Link>
+
         </div>
       </div>
 
