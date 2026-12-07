@@ -411,97 +411,154 @@ Pickup Date: ${pickupDate}`;
 
 
 
-{/* LOADZY PROFESSIONAL LAUNCH STRIP */}
-<section className="w-full overflow-hidden border-b border-slate-200 bg-white">
-  <div className="mx-auto flex min-h-[88px] w-full items-center justify-between gap-4 px-5 py-3 xl:px-10">
 
-    
-{/* BRAND - ACTUAL LOADZY LOGO */}
-<div className="flex shrink-0 items-center gap-3">
-  <div className="flex items-center gap-2">
+{/* LOADZY PROFESSIONAL LAUNCH STRIP */}
+<section className="w-full border-b border-slate-200 bg-white">
+  <div className="mx-auto w-full max-w-7xl px-3 py-3 sm:px-5 lg:px-8">
+</div>
+
+{/* MOBILE LAYOUT */}
+<div className="mx-auto grid w-full max-w-[340px] grid-cols-2 gap-x-2 gap-y-1 px-2 py-1 md:hidden">
+
+  {/* BRAND */}
+  <div className="col-span-2 flex items-center justify-center gap-3 border-b border-slate-200 pb-3">
     <img
       src="/loadzy-icon.png"
       alt="Loadzy Truck Logo"
-      className="h-12 w-[76px] object-contain"
+      className="h-11 w-16 object-contain"
     />
     <div>
-      <p className="text-2xl font-black tracking-tight text-[#08172D]">
+      <p className="text-2xl font-black text-[#08172D]">
         Load<span className="text-[#80D900]">zy</span>
       </p>
-      <p className="whitespace-nowrap text-[10px] font-semibold text-slate-600">
+      <p className="text-xs font-semibold text-slate-600">
         Logistics Made Simple
       </p>
     </div>
   </div>
 
-  <div className="hidden border-l border-slate-300 pl-3 lg:block">
-    <p className="whitespace-nowrap text-xs font-extrabold text-[#08172D]">
-      Direct Loads
-    </p>
-    <p className="whitespace-nowrap text-xs font-bold text-[#65A900]">
-      No Commission
-    </p>
+  {/* SOFT LAUNCH */}
+  <div className="flex items-center justify-center gap-2">
+    <span className="text-2xl">📣</span>
+    <div>
+      <p className="rounded bg-[#07552B] px-2 py-1 text-xs font-bold text-white">App Now in</p>
+      <p className="text-base font-black italic text-[#70C900]">Soft Launch</p>
+    </div>
   </div>
-</div>
 
-
-    <div className="hidden h-12 w-px shrink-0 bg-slate-300 xl:block" />
-
-    {/* SOFT LAUNCH */}
-    <div className="flex shrink-0 items-center gap-2">
-      <span className="text-3xl">📣</span>
-      <div>
-        <p className="whitespace-nowrap rounded-md bg-[#07552B] px-3 py-1 text-sm font-bold text-white">
-          App Now in
-        </p>
-        <p className="mt-1 whitespace-nowrap text-xl font-black italic leading-none text-[#70C900]">
-          Soft Launch
-        </p>
-      </div>
+  {/* REGISTRATION */}
+  <div className="flex items-center justify-center gap-2">
+    <span className="text-2xl">🚚</span>
+    <div>
+      <p className="text-xs font-extrabold text-[#08172D]">Truck Registration</p>
+      <p className="text-xs font-bold text-[#168B26]">Is Now Started! ✓</p>
     </div>
+  </div>
 
-    <div className="hidden h-12 w-px shrink-0 bg-slate-300 lg:block" />
-
-    {/* REGISTRATION */}
-    <div className="flex shrink-0 items-center gap-2">
-      <span className="text-3xl">🚚</span>
-      <div>
-        <p className="whitespace-nowrap text-sm font-extrabold text-[#08172D]">
-          Truck Registration
-        </p>
-        <p className="mt-1 whitespace-nowrap rounded-full bg-[#168B26] px-3 py-1 text-sm font-bold text-white">
-          Is Now Started! ✓
-        </p>
-      </div>
+  {/* DIRECT LOADS */}
+  <div className="flex items-center justify-center gap-2">
+    <span className="text-2xl">📦</span>
+    <div>
+      <p className="text-sm font-extrabold text-[#08172D]">Direct Loads</p>
+      <p className="text-xs font-bold text-[#65A900]">No Commission</p>
     </div>
+  </div>
 
-    <div className="hidden h-12 w-px shrink-0 bg-slate-300 xl:block" />
-
-    {/* LAUNCH DATE */}
-    <div className="flex shrink-0 items-center gap-2">
-      <span className="text-3xl">📅</span>
-      <div>
-        <p className="whitespace-nowrap text-xs font-bold text-[#08172D]">
-          Full App Launch in
-        </p>
-        <p className="whitespace-nowrap text-xl font-black italic text-[#07552B]">
-          January 2027
-        </p>
-      </div>
+  {/* LAUNCH DATE */}
+  <div className="flex items-center justify-center gap-2">
+    <span className="text-2xl">📅</span>
+    <div>
+      <p className="text-xs font-bold text-[#08172D]">Full App Launch</p>
+      <p className="text-base font-black italic text-[#07552B]">January 2027</p>
     </div>
+  </div>
 
-    {/* REGISTER CTA */}
-    
+  {/* REGISTER BUTTON */}
   <a
-  href="https://play.google.com/store/apps/details?id=com.loadzy.app"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="shrink-0 rounded-full border-[3px] border-[#83D900] bg-[#07552B] px-5 py-3 text-sm font-extrabold text-white shadow-sm transition hover:bg-[#0A7138]"
->
-  Register Your Truck Now →
-</a>
+    href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="col-span-2 flex min-h-12 items-center justify-center rounded-full border-2 border-[#83D900] bg-[#07552B] px-4 py-3 text-sm font-extrabold text-white"
+  >
+    Register Your Truck Now →
+  </a>
 </div>
+
+    {/* DESKTOP LAYOUT */}
+    <div className="hidden min-h-[88px] items-center justify-between gap-4 md:flex">
+
+      <div className="flex shrink-0 items-center gap-3">
+        <img
+          src="/loadzy-icon.png"
+          alt="Loadzy Truck Logo"
+          className="h-12 w-[76px] object-contain"
+        />
+        <div>
+          <p className="text-2xl font-black text-[#08172D]">
+            Load<span className="text-[#80D900]">zy</span>
+          </p>
+          <p className="whitespace-nowrap text-[10px] font-semibold text-slate-600">
+            Logistics Made Simple
+          </p>
+        </div>
+        <div className="hidden border-l border-slate-300 pl-3 lg:block">
+          <p className="whitespace-nowrap text-xs font-extrabold text-[#08172D]">
+            Direct Loads
+          </p>
+          <p className="whitespace-nowrap text-xs font-bold text-[#65A900]">
+            No Commission
+          </p>
+        </div>
+      </div>
+
+      <div className="flex shrink-0 items-center gap-2">
+        <span className="text-3xl">📣</span>
+        <div>
+          <p className="whitespace-nowrap rounded-md bg-[#07552B] px-3 py-1 text-sm font-bold text-white">
+            App Now in
+          </p>
+          <p className="mt-1 whitespace-nowrap text-xl font-black italic text-[#70C900]">
+            Soft Launch
+          </p>
+        </div>
+      </div>
+
+      <div className="flex shrink-0 items-center gap-2">
+        <span className="text-3xl">🚚</span>
+        <div>
+          <p className="whitespace-nowrap text-sm font-extrabold text-[#08172D]">
+            Truck Registration
+          </p>
+          <p className="mt-1 whitespace-nowrap rounded-full bg-[#168B26] px-3 py-1 text-sm font-bold text-white">
+            Is Now Started! ✓
+          </p>
+        </div>
+      </div>
+
+      <div className="flex shrink-0 items-center gap-2">
+        <span className="text-3xl">📅</span>
+        <div>
+          <p className="whitespace-nowrap text-xs font-bold text-[#08172D]">
+            Full App Launch in
+          </p>
+          <p className="whitespace-nowrap text-xl font-black italic text-[#07552B]">
+            January 2027
+          </p>
+        </div>
+      </div>
+
+      <a
+        href="https://play.google.com/store/apps/details?id=com.loadzy.app"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="shrink-0 rounded-full border-[3px] border-[#83D900] bg-[#07552B] px-5 py-3 text-sm font-extrabold text-white shadow-sm transition hover:bg-[#0A7138]"
+      >
+        Register Your Truck Now →
+      </a>
+
+    </div>
 </section>
+
 
 
 {/* Navigation */}
