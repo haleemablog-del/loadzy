@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.loadzy.app",
+      "sha256_cert_fingerprints": [
+        "EE:B2:7D:5A:13:A2:43:E0:96:47:33:40:95:1E:C6:79:12:C0:5A:80:8F:7C:EF:0E:23:A6:CD:BB:59:99:A8:12"
+      ]
+    }
+  }
+]
